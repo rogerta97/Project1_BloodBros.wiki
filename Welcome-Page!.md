@@ -1,1 +1,23 @@
-Welcome to the Project1_BloodBros wiki!
+
+#Blood Bros 
+___
+![](http://4.bp.blogspot.com/-ZJYpxm5i1NI/T8p9FMT1pwI/AAAAAAAAAq0/w6Z1rz3JwL8/s640/blood_bros_1.png)
+
+Blood Bros is an arcade game released in 1990 by TAD Corporation, the game takes place on the far west and the main character is a cowboy who is parter with an indian, which you can choose as a second player. The main target is to shot everything it's moving, you can shoot from animals that go around till planes and buildings. "Això s'ha d'extendre!"
+
+## Counts:
+
+**Slack**:
+* Andrey Ivanov: Andrey(andrey80765202).
+* Roger Tello: Rogerta97.
+* Oliver Cabezas:
+* Rodrigo De Pedro:
+
+**GuitHub**:
+* Andrey Ivanov: andreyivn.
+* Roger Tello: Rogerta97.
+* Oliver Cabezas: 
+* Rodrigo De Pedro:
+
+
+
