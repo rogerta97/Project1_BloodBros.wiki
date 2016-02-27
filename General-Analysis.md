@@ -6,7 +6,7 @@ In those times there were not just _Blood Bros_ as this genre, there were some p
 ![Ripoff: Pirates](http://www.hardcoregaming101.net/cabal/pi01.png)
 ![Bootleg: Hard Times](http://www.hardcoregaming101.net/cabal/ht01.png)
 
-Apart from the different games of TAD, concretely _Cabal_ was changing interface and a little bit of graphics depending on the console it's executed:
+Apart from the different games of TAD, concretely _Cabal_ was changing interface and a little bit of graphics depending on the console it's executed, it's a good thing to know since it game has been the reference for the others and of course for _Blood Bros_:
 
 ![Cabal Nes](http://www.hardcoregaming101.net/cabal/cabal-comparison-nes.png)
 ![Cabal Amstrad CPC](http://www.hardcoregaming101.net/cabal/cabal-comparison-amstrad.png)
