@@ -5,8 +5,11 @@ ___
 
 Blood Bros is an arcade game released in 1990 by TAD Corporation, the game takes place on the far west and you have to take the guns of a cowboy who is parter with an indian, which you can choose as a second player when playing co-op mode. The main target is basically to shot everything it's moving, you can shoot from animals that go around till planes and buildings, those will let points when you shoot them. "Això s'ha d'extendre!"
 
-Go see [Background](Background). 
-Go see [Background](Background). 
+*Go see [general Analysis](General Analysis).
+*Go see [design](Design). 
+*Go see [art](Art). 
+*Go see [UI](UI).
+*Go see [Audio](Audio).
 
 ## Counts:
 
