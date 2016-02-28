@@ -40,3 +40,8 @@ Although _Blood Bros._ was never ported to other consoles further the arcade mac
 
 The game was developed over _Cabal_, taking it's fun gameplay, improving the visual quality and adding a two-player feature, greatly improving the playing experience. It's a quite common strategy in the video game market to "redo" a succesful game in order to ensure the success. Although it can be considered a risky strategy, as the public can be quickly tired of the same gameplay rules. However, the changes done in Blood Bros in comparison to _Cabal_ did really matter on the field, allowing the player to feel different experiences through different levels, i.e. kayaking enemies, a giant zeppelin, fire breathing giant birds... 
 The two-player mode fitted perfectly the game mechanics of _Blood Bros._, raising to even higher levels the action on the screen. It did pretty well both on sales and critics, although it was noticed the fact of the similarity with _Cabal_.
+
+## Techincal  profile
+
+(to do)
+> history of the game ja esta explicada en els altres apartats <
