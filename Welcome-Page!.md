@@ -6,6 +6,10 @@ ___
 Blood Bros is an arcade game released in 1990 by TAD Corporation. The game takes place on the far west where you have to take control of a cowboy and his indian brother, which can be chosen as a second player when playing in co-op mode. The main goal of the game is to defeat Big Bad John, the most dangerous outlaw of the west, by shooting all the enemies fool enough to try to kill you, including armored trains, giant birds or combat planes. The environment is destroyable, and sometimes will appear NPCs that drop items when shot like shotguns or extra lives. The main feature of the game is the fast action and the high intensity level.
 
 * Go see [general analysis](General Analysis).
+       - Brief game summary and genre.
+       - Context.
+       - Similar games. 
+       - market positioning.
 * Go see [design](Design). 
 * Go see [art](Art). 
 * Go see [UI](UI).
