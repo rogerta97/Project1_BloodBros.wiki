@@ -3,7 +3,7 @@
 ___
 ![](http://4.bp.blogspot.com/-ZJYpxm5i1NI/T8p9FMT1pwI/AAAAAAAAAq0/w6Z1rz3JwL8/s640/blood_bros_1.png)
 
-Blood Bros is an arcade game released in 1990 by TAD Corporation, the game takes place on the far west and you have to take the guns of a cowboy who is parter with an indian, which you can choose as a second player when playing co-op mode. The main target is basically to shot everything it's moving, you can shoot from animals that go around till planes and buildings, those will let points, weapons, and different objects when you shoot them, you will be able to pick up the objects for giving more damage to you character. "Això s'ha d'extendre!, pero no se hasta que punto porque llega un momento que ya estoy explicando demasiado i eso formaria parte del Design."
+Blood Bros is an arcade game released in 1990 by TAD Corporation. The game takes place on the far west where you have to take control of a cowboy and his indian brother, which can be chosen as a second player when playing in co-op mode. The main goal of the game is to defeat Big Bad John, the most dangerous outlaw of the west, by shooting all the enemies fool enough to try to kill you, including armored trains, giant birds or combat planes. The environment is destroyable, and sometimes will appear NPCs that drop items when shot like shotguns or extra lives. The main feature of the game is the fast action and the high intensity level.
 
 * Go see [general analysis](General Analysis).
 * Go see [design](Design). 
@@ -17,13 +17,13 @@ Blood Bros is an arcade game released in 1990 by TAD Corporation, the game takes
 * Andrey Ivanov: Andrey(andrey80765202).
 * Roger Tello: Rogerta97.
 * Oliver Cabezas:
-* Rodrigo De Pedro:
+* Rodrigo De Pedro: rodrigodpl
 
 **GuitHub**:
 * Andrey Ivanov: andreyivn.
 * Roger Tello: Rogerta97.
 * Oliver Cabezas: 
-* Rodrigo De Pedro:rodrigodpl
+* Rodrigo De Pedro: rodrigodpl
 
 
 
