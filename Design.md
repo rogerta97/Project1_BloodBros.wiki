@@ -2,8 +2,12 @@
 
 In blood Bros, a Cowboy an Indian team-up to hunt the most wanted criminal in Dodge City “Big Bad John”.
 The player character are seen from behind. Some screens feature protective walls (which can be destroyed or get damaged by enemy or own fire).
+
 The player starts with 2 lives that appear in form of spheres under the dynamite bars, when the player loses the lives has 10 seconds to use a credit and continue the game, when the players die drops the Machinegun and maybe a 1-up live, when the player die the foe bar continue in the same level but Boss fights, however, start from the beginning.
-The player starts with the primary gun with limitless ammunition and 10 dynamites, with which defeat the enemy troops and structures which collapses and shows hidden people (if shoot them drops objects or points) enemies guards. To complete the level there is a bar on the bottom called “foe” that shows the number of enemies in columns or the boss lives at the final stages, when the bar is empty means a successful completion of the level, all the remaining buildings and enemies on screen collapses by a explosion and the player goes to the next step with “victory dance walk” in to the horizon from cabal.
+
+The player starts with the primary gun with limitless ammunition and 10 dynamites, with which defeat the enemy troops and structures which collapses and shows hidden people (if shoot them drops objects or points) enemies guards.
+To complete the level there is a bar on the bottom called “foe” that shows the number of enemies in columns or the boss lives at the final stages, when the bar is empty means a successful completion of the level, all the remaining buildings and enemies on screen collapses by a explosion and the player goes to the next step with “victory dance walk” in to the horizon from cabal.
+
 Power-ups appear from time to tie, dropped by objects destroyed onscreen, special character who may run across, pigs, tip can or the little Indian who appears at the beginning of the last level of every stage.
 
 **Stages**
