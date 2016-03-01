@@ -6,7 +6,14 @@ _Blood Bros._ is a shoot'em'up arcade machine game, published in Japan by TAD Co
 
 ## Context:
 
-Blood Bros. appeared on the later period of arcade machines, when the market was benefiting from a slight increse of the popularity of arcades due to the arising beat'em'up and shoot'em'up genres. The game mechanics didn't were a great innovation, as they were mostly a copy of a previously released game, _Cabal_. Although the game wasn't a failure, it didn't reach the huge sells of competitors like _Pac-Man_, _Donkey Kong_ or _Defender_. It had a succesor developed under the same mechanics, but as most of the arcade machine market, was quickly surpassed by the home consoles success derived by the freshly released SNES and SEGA Mega Drive.
+Blood Bros appeared on the later period of arcade machines, the team that originally developed the game was structured like following: 
+
+* Program : Dai. Kohama
+* Direction : Hiro. Kakiuchi
+* Graphic : Jun. Matsubara, Tetsu. Shiraishi, Jun. Fujisaku, Nao. Shishino
+* Sound : Yus. Aoki, Yuj.
+
+Tezuka when the market was benefiting from a slight increse of the popularity of arcades due to the arising beat'em'up and shoot'em'up genres. The game mechanics didn't were a great innovation, as they were mostly a copy of a previously released game, _Cabal_. Although the game wasn't a failure, it didn't reach the huge sells of competitors like _Pac-Man_, _Donkey Kong_ or _Defender_. It had a succesor developed under the same mechanics, but as most of the arcade machine market, was quickly surpassed by the home consoles success derived by the freshly released SNES and SEGA Mega Drive.
 
 
 
