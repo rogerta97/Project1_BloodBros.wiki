@@ -20,13 +20,13 @@ Blood Bros is an arcade game released in 1990 by TAD Corporation. The game takes
 **Slack**:
 * Andrey Ivanov: Andrey(andrey80765202).
 * Roger Tello: Rogerta97.
-* Oliver Cabezas:
+* Oliver Cabezas: Oliver91
 * Rodrigo De Pedro: rodrigodpl
 
-**GuitHub**:
+**GitHub**:
 * Andrey Ivanov: andreyivn.
 * Roger Tello: Rogerta97.
-* Oliver Cabezas: 
+* Oliver Cabezas: Artifice91
 * Rodrigo De Pedro: rodrigodpl
 
 
