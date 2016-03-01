@@ -10,6 +10,17 @@ To complete the level there is a bar on the bottom called “foe” that shows t
 
 Power-ups appear from time to tie, dropped by objects destroyed onscreen, special character who may run across, pigs, tip can or the little Indian who appears at the beginning of the last level of every stage.
 
+_**Controls**_
+
+arrows - move the crosshair in all the screen to help us reach the enemies
+         \ move hero (left and right only) tapping down the character bends.
+
+Button 1 - shoot, every tap makes a shoot if you hold it then the characther keep shoting and doesn't move with the arrows only the crosshair.
+
+Button 2 - the character jumps to dodge the bullets you can chosee the direction with the arrows, if you press this button with the down arrow presses the character rolls.
+
+Button 3 - throw dynamite to the crosshair position.
+
 # **Stages**
 
 _(*)Enemies will showed in the next point(falten els sprites)_
@@ -31,4 +42,3 @@ _Shotgun_-> Heavy damage the most powerful weapon but the slower one. Dropped by
 _Machinegun_-> Bit weaker than the shotgun but is the fastest shooting weapon. Obtained of the pink pig, the little Indian who appears in the final level of every stage and when you die, if you collect more than one the time is increased.
 
 _1-up_-> Shooting the Tin can 8 consecutive time on the first try in level 1-1 and 4-1. Few times when you die the game drops a 1-up with the machinegun to catch you and use a credit. In 2-player-mode the other player can steal this bonuses.
-
