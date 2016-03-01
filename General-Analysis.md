@@ -43,6 +43,4 @@ The two-player mode fitted perfectly the game mechanics of _Blood Bros._, raisin
 
 ## Techincal  profile
 
-The game made for arcade machines, needed a Main CPU of 10Mhz, so they used a Motorola 68000, their graphic card was a Zilog Z80 that was running at 3.57 Mhz, whereas they used sound chips like YM3812 or OKI6295, the first one was running at 3.57 Mhz while the second one worked at 8Khz, those hardware seems to be clearly a bad one nowadays, but it's much enough for running a 2D-based game like __Blood Bros__ was.   
-
-> history of the game ja esta explicada en els altres apartats <
+The game was only supported by arcade machines, thus it needed quite few hardware power to run. The main CPU of the arcade machines of _Blood Bros._ was the Motorola 68000, which worked on 10 MHz, supported by a Zilog Z80 to control the sound system. It contained sound integrated systems like YM3812 or OKI6295, the first ran at 3.57 Mhz while the second ran at 8Khz. This hardware is clearly overpassed by current technology, but it was enough to run a low-requirements game like _Blood Bros._
