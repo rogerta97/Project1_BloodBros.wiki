@@ -1,4 +1,4 @@
-**Gameplay**
+# **Gameplay**
 
 In blood Bros, a Cowboy an Indian team-up to hunt the most wanted criminal in Dodge City “Big Bad John”.
 The player character are seen from behind. Some screens feature protective walls (which can be destroyed or get damaged by enemy or own fire).
@@ -10,7 +10,7 @@ To complete the level there is a bar on the bottom called “foe” that shows t
 
 Power-ups appear from time to tie, dropped by objects destroyed onscreen, special character who may run across, pigs, tip can or the little Indian who appears at the beginning of the last level of every stage.
 
-**Stages**
+# **Stages**
 
 _(*)Enemies will showed in the next point(falten els sprites)_
 _(**) Special character drop bonusses._
@@ -20,14 +20,15 @@ Very easy level, few basic enemies and 3 barrels to cover shoots the enemies app
 At the beginning of the stage you can get a 1-up and 10.000 points, need to shoot the tip can 8 times consecutive. Shooting the two big building, when the left building collapses appear a man-on-toilet (special character)**, the and the right building shows a couple kissing.
 
 
-**Bonusses**
+# **Bonusses**
 
-**Points**-> When you destroy building, big enemies like the zeppelin, planes and the tin-can. You can get 1000, 2000, 5000, 7000, 10000 and 20000 point.
+_Points-_> When you destroy building, big enemies like the zeppelin, planes and the tin-can. You can get 1000, 2000, 5000, 7000, 10000 and 20000 point.
 
-**Dynamite**-> Heavy damage in area. Shooting the orange pig, the special character like ladies, the tin can, enemies like machinegun and if you shoot a bomb in the air that will be destroyed and drop a dynamite bar.
+_Dynamite_-> Heavy damage in area. Shooting the orange pig, the special character like ladies, the tin can, enemies like machinegun and if you shoot a bomb in the air that will be destroyed and drop a dynamite bar.
 
-**Shotgun**-> Heavy damage the most powerful weapon but the slower one. Dropped by the gray pig, special characters and in some cases the tin can. If you collect more of one at the same time the duration is incremented.
+_Shotgun_-> Heavy damage the most powerful weapon but the slower one. Dropped by the gray pig, special characters and in some cases the tin can. If you collect more of one at the same time the duration is incremented.
 
-**Machinegun**-> Bit weaker than the shotgun but is the fastest shooting weapon. Obtained of the pink pig, the little Indian who appears in the final level of every stage and when you die, if you collect more than one the time is increased.
+_Machinegun_-> Bit weaker than the shotgun but is the fastest shooting weapon. Obtained of the pink pig, the little Indian who appears in the final level of every stage and when you die, if you collect more than one the time is increased.
 
-**1-up**-> Shooting the Tin can 8 consecutive time on the first try in level 1-1 and 4-1. Few times when you die the game drops a 1-up with the machinegun to catch you and use a credit. In 2-player-mode the other player can steal this bonuses.
+_1-up_-> Shooting the Tin can 8 consecutive time on the first try in level 1-1 and 4-1. Few times when you die the game drops a 1-up with the machinegun to catch you and use a credit. In 2-player-mode the other player can steal this bonuses.
+
