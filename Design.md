@@ -12,7 +12,8 @@ Power-ups appear from time to tie, dropped by objects destroyed onscreen, specia
 
 _**Controls**_
 
-arrows - move the crosshair in all the screen to help us reach the enemies
+**P1**
+joystick/arrows - move the crosshair in all the screen to help us reach the enemies
          \ move hero (left and right only) tapping down the character bends.
 
 Button 1 - shoot, every tap makes a shoot if you hold it then the characther keep shoting and doesn't move with the arrows only the crosshair.
@@ -20,6 +21,9 @@ Button 1 - shoot, every tap makes a shoot if you hold it then the characther kee
 Button 2 - the character jumps to dodge the bullets you can chosee the direction with the arrows, if you press this button with the down arrow presses the character rolls.
 
 Button 3 - throw dynamite to the crosshair position.
+
+**P2**
+uses the same mechanics selecting other buttons to move and play.
 
 # **Stages**
 
