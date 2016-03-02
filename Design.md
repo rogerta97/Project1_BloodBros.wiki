@@ -78,21 +78,45 @@ In the first stage, the player will start with two lives, zero points, the basic
 
 The stage will be beaten once the FOE bar is depleted by defeating all the enemies or the boss. Once finished, all destroyable elements in the scenario will collapse and the character will do the "victory dance".
 
+> The stage format provided will be:
+>
+>
+> **Stage X-X** (scenario):  
+> - Difficulty level. Obtainable power-ups (NPC shooting). Destroyable elements.  
+> - List and brief description of enemies (coded with a number for later reference).  
+> - Tips to beat the level (*).  
+> 
+>
+>
+>(*)_SNPC: Special NPC (drops power-ups or points)._
+
 _(*)Enemies will showed in the next point(falten els sprites)_
 _(**) Special character drop bonusses._
 
-Stage 1-1-> Old west city. 
-Enemies* 1,2,3,4.
-Very easy level, few basic enemies and 3 barrels to cover shoots the enemies appears from left and right side and show off the buiding.
-At the beginning of the stage you can get a 1-up and 10.000 points, need to shoot the tip can 8 times consecutive. Shooting the two big building, when the left building collapses appear a man-on-toilet (special character)**, the and the right building shows a couple kissing.
-Enemies appear from the windows of the buildings, on the front they appears from the left and right lines. Cowboy orange can appear walking or riding a horse only shoots, cowboy blue throws bombs and also shoots. Diligence will appear but do nothing.
+**Stage 1-1** (Old west city).  
+* Very easy level. Shotgun and dynamite. Two near buildings and three far away, and the rolling cover barrels.  
+* Enemies (1, 2, 3, 4): 
+    - Orange shirt cowboy (1): very low health, only shoots.  
+    - Orange shirt mounted cowboy (2): low health, only shoots, faster due to the horse. The horse can be shot for extra points.  
+    - Blue shirt cowboy (3): low health, can shoot and throw bombs.
+    - Unnarmed diligence(4): medium healt, grants points when destroyed but does not attack the player.
+* At the beginning of the stage you can get a 1-up and 10.000 pointsif you are able to shoot eight times the Tin-can before it hits the ground, only at the first try. Shooting the left building will make appear a man-on-toilet (_SPNC_), while in the right one a couple kissing (_SPNC_). Enemies will appear from the sides and from the building's windows, so take them down quickly.
 
-Stage 1-2 -> Meadow. 
-Enemies* 1,4(show the gun),5,6,7,8(do nothing)
-easy level. Objects & buildings  rock (cover), 2 houses and a windmill.
-Destroying the 2 buildings appears special character on the left a woman taking a bath on the right an Indian playing the guitar shoot them to get 1000 points and a shotgun.
-Cowboy and Indian-orange the basic enemy type only shoots, blue Indian thrown grenade&shoot , planes thrown 3 bombs, zeppelin appears when the buildings are destroyed (do nothing).
-cheat: shoot the trees behind the buildings every group of three drops 20000p after consecutive shooting.
+
+**Stage 1-2** (Meadow) 
+* Enemies* 1, 4b(show the gun), 5,6, 7, 8(do nothing), 9, 10.
+* Very easy level. Shotgun. Two houses and a windmill.
+* Enemies:
+      - Orange shirt cowbow (1).
+      - Gunnery diligence (4b): same as the unnarmed diligance, but now it has shooting cannon.
+      - Orange shirt indian (5): same as (1), but with slightly higher health.
+      - Orange shirt mounted indian (6): same as (2), but with slightly higher health.
+      - Blue shirted indian (7): same as (3), but with slightly higher health.
+      - Indian chieftain (8): (mounted??) low health, shoots.
+      - Bombardment plane (9): a plane coming from the sky that will drop bombs on the player. Medium health, great area of effect.
+      - Unnarmed zeppelin: (10): It will appear after collapsing the buildings. Medium health. Does not attack the player.
+* By destroying the left building it will appear a woman taking a bath (_SPNC_) and by destroying the right one a indian playing the guitar, shoot at them to obtain points and the shotgun. Mind that the area of damage of the plane is quite large. If you continously fire to the trees behind the buildings it will keep dropping 20000 points bonus.
+Destroying the 2 buildings appears special character on the left a woman taking a bath on the right an Indian playing the 
 
 Stage 1-3 -> Bridge River.
 Enemies* 4,5,6,7,8,9.
