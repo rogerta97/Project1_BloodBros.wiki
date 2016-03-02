@@ -27,23 +27,31 @@ The player's character is located on first plane, with an always static point of
 
 * **Destroyable scenario elements**: Several of the buildings and structures of the game can be collapsed by inflicting damage to them, granting points, showing Points NPCs and eliminating enemy coberture.
 
-* **NPCs**: There are two main kinds of NPCs in the game: the power-up NPCs and Special NPCs. The power-up ones are always the same (the three hogs and the little indian) and grant always the same power-up. They appear always from the sides of the screen (but at different profundity layers) and already in movement. The Special NPCs are usually innocent citizens that will appear when some scenario element is destroyed and will try to flee immediately, although it includes some other elements like the horses of defeated enemies. They can grant points, dynamite or the shotgun power-up when shot. 
+* **NPCs**: There are two main kinds of NPCs in the game: the power-up NPCs and Special NPCs. 
+ - The power-up NPCs are always the same (the three hogs and the little indian) and grant always the same power-up. They appear always from the sides of the screen (but at different profundity layers) and already in movement. 
+ - The Special NPCs are usually innocent citizens that will appear when some scenario element is destroyed and will try to flee immediately, although it includes some other elements like the horses of defeated enemies. They can grant points, dynamite or the shotgun power-up when shot. 
 
 * **Power Ups:**
 
-_Points-_> When you destroy a building or defeat heavy enemies like the zeppelin or planes some points will fall out. It can contain 1000, 2000, 5000, 7000, 10000 or 20000 points depending on the level and the destroyed element. The Tin-can can drop points too, increasing the value in every consecutive shot.
+ - **Points:** When you destroy a building or defeat heavy enemies like the zeppelin or planes some points will fall out. It can contain 1000, 2000, 5000, 7000, 10000 or 20000 points depending on the level and the destroyed element. The Tin-can can drop points too, increasing the value in every consecutive shot.
 
-_Dynamite_-> Replensihes one use of the dynamite weapon. It can be obtained by defeating heavy enemies (or by exploding an enemy bomb in the air) granting one dynamite power-up, or by shooting Special NPCs and the orange hog, granting one power-up per shot.
+ - **Dynamite:** Replensihes one use of the dynamite weapon. It can be obtained by defeating heavy enemies (or by exploding an enemy bomb in the air) granting one dynamite power-up, or by shooting Special NPCs and the orange hog, granting one power-up per shot.
 
-_Shotgun_-> Changes the main weapon of the player by the shotgun (although the character is shown always with the same gun). The shotgun power-up changes the aiming reticle, and increases damage value altough decreasing rate of fire. It can be dropped by the gray pig, Special NPCs and in some cases the Tin-can. It has unlimited ammo but only lasts a limited amount of time. If another shotugun power-up is collected while the current isn't depleted, the lasting time increases.
+ - **Shotgun:** Changes the main weapon of the player by the shotgun (although the character is shown always with the same gun). The shotgun power-up changes the aiming reticle, and increases damage value altough decreasing rate of fire. It can be dropped by the gray pig, Special NPCs and in some cases the Tin-can. It has unlimited ammo but only lasts a limited amount of time. If another shotugun power-up is collected while the current isn't depleted, the lasting time increases.
 
-_Machinegun_-> Uses the same rules than the shotgun, but in this case the damage is reduced but the firing rate is greatly increased. It can be obtained from the pink pig, from the little Indian who appears in the final stage of every level and  it will appear automatically when you run out of lifes.
+ - **Machinegun:** Uses the same rules than the shotgun, but in this case the damage is reduced but the firing rate is greatly increased. It can be obtained from the pink pig, from the little Indian who appears in the final stage of every level and  it will appear automatically when you run out of lifes.
 
-_1-up_-> The least frequent power-up on the game. Can only be obtained by shooting the Tin-can eight consecutive time on the first try in level 1-1 and 4-1. It also pops up when you run out of lives, although in co-op  mode the second player can pick it up.
+ - **1-up:** The least frequent power-up on the game. Can only be obtained by shooting the Tin-can eight consecutive time on the first try in level 1-1 and 4-1. It also pops up when you run out of lives, although in co-op  mode the second player can pick it up.
 
 * **User Interface:**
 
+ - **Dynamite meter:** shows hoy many dynamite throws can you perform, unabling the feature if the counter reaches zero. Up to ninety-nine charges, if the meter is already on ninety-nine and the player picks up a dynamite power-up it will disappear but the meter won't increase.
 
+ - **FOE meter:** A stage progression bar that shows the player of many enemies must be defeated in order to complete the stage. It displays how many enemies must the player defeat, not hoy many enemies are left in the stage, so the last enemy you kill hasn't got to be the last enemy on the screen. If the player keep dodging bullets but doesn't kill enemies, the FOE bar keeps equal. In not-boss stages, if the player loses a life, the FOE bar keeps equal. However, once the level boss has appeared, the FOE meter will display it's health and will be fully repleted if the player dies. This does not happen in co-op mode unless both players die at the same time.
+
+ - **Score meter**: a display showing the current points of each of the current players and the top score on the high-scores page.
+
+ - **Credit meter**: a display showing how many credits does the player currently have. 
 
 
 
