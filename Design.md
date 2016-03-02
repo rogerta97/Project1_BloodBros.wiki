@@ -2,7 +2,7 @@
 
 ### Starting the game:
 
-Once a credit has been introduced, the player can access the main menu. From there he can travel to several screens, furtherly explained on the [UI section](https://github.com/rodrigodpl/Project1_BloodBros/wiki/UI). If there's enough credits, the second player can join now the game and co-op gameplay is loaded. The main player will always have assigned the cowboy character, and the second the indian. Although the indian carries a rifle as main weapon and the cowboy two revolvers, the basic shot of both of them is equal in all the aspects. The gameplay is as well equal for both players, so for further on we will assume that there's only one player.
+Once a credit has been introduced, the player can enter the game. If there's enough credits, the second player can join now the game and co-op gameplay is loaded. The main player will always have assigned the cowboy character, and the second the indian. Although the indian carries a rifle as main weapon and the cowboy two revolvers, the basic shot of both of them is equal in all the aspects. The gameplay is as well equal for both players, so for further on we will assume that there's only one player.
 
 ### Game progression:
 
