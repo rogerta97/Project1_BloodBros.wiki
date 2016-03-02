@@ -6,7 +6,7 @@ Once a credit has been introduced, the player can access the main menu. From the
 
 ### Game progression:
 
-The game is divided in five levels of increased difficulty, containing each one four stages. The last stage of every level features a Boss battle where the skill of the player will be highly challenged. In the last stage of the fifth level the player must face Big Bad John, the final boss of the game, who when defeated allows the player to finish the game. 
+The game is divided in five levels of increased difficulty, containing each one four stages. The last stage of every level features a Boss battle where the skill of the player will be highly challenged. The player must defeat enough enemies or the stage boss in order to complete it and progress in the game. The player loses a life if an enemy bullet or explosion contacts it's body, either by direct hit or by dodging and ending over one. If the player loses all his lifes he must consume a credit to keep player or after a certain time the game will enter into stand-by mode. The game is beaten when the player defeats the Final Boss on stage 5-4.
 
 ### Stage gameplay:
 
@@ -16,10 +16,10 @@ The player's character is located on first plane, with an always static point of
 
 **Character abilities:**
 
-* Moving through the screen: the player can run, jump and crouch, but only in left and right directions. He cannot go forward nor backwards. He cannot walk outside the screen.
-* Shooting: the player can defeat the enemies by shooting at them. The game uses the same input to move the player and to move the aiming reticle, switching between them if the shoot button is pressed. The character will keep firing automatically for as long the shoot button is pressed. The rate of fire and damage of the shot depends on if there's any weapon power up activated.
-* Dodging: the player can roll to left and right in order to evade enemy attacks. The player is invulnerable while is rolling, but if he ends over a bullet or a explosion he can die.
-* Throwing dynamite: is the secondary weapon of the player, allowing him to inflict high damage on a big area of the scenario. While the ammo of the main weapon is unlimited, the dynamite runs out when using it. It is repleted by catching dynamite power ups during the game.
+* **Move through the screen**: the player can run, jump and crouch, but only in left and right directions. He cannot go forward nor backwards. He cannot walk outside the screen.
+* **Shoot**: the player can defeat the enemies by shooting at them. The game uses the same input to move the player and to move the aiming reticle, switching between them if the shoot button is pressed. The character will keep firing automatically for as long the shoot button is pressed. The rate of fire and damage of the shot depends on if there's any weapon power up activated.
+* **Dodge**: the player can roll to left and right in order to evade enemy attacks. The player is invulnerable while is rolling, but if he ends over a bullet or a explosion he can die.
+* **Throw dynamite**: is the secondary weapon of the player, allowing him to inflict high damage on a big area of the scenario. While the ammo of the main weapon is unlimited, the dynamite runs out when using it. It is repleted by catching dynamite power ups during the game.
 
 **In-stage elements:**
 
@@ -56,7 +56,7 @@ The player's character is located on first plane, with an always static point of
  - **Credit meter**: a display showing how many credits does the player currently have. 
 
 
-### **Controls:**
+### Controls:
 
 The game was developed for arcade machines so it features arcade-adapted controls. Nowadays it can be played mostly only on computer emulator, so we will provide some comfortable-playing computer controls, but minding that each user can modify them as they like.
 
@@ -72,7 +72,7 @@ Both players have the same control characteristics, so it will we provided only 
 * **Dynamite throw** (button3 / Alt key / Space): throws a dynamite to wherever the reticle is aiming to. Can be tapped quickly to throw several charges. If pressed does not change the movement control into aiming controls.
 
 
-### **Stages:**
+### Stages:
 
 In the first stage, the player will start with two lifes, zero points, the basic weapon and ten dynamite charges. Everytime a stage is beaten, the number of lifes, the points and the dynamite charges will be kept, but if the player has equipped some power-up weapoon, it will be lost.
 
@@ -108,5 +108,4 @@ At the beginning of the level the little Indian will appear try to shoot him to 
 
 _**_**BOSS**_: The Train**_
 Easy boss, shoot the train while it moves down the screen. When the train get closer shoot to the cannons to destroy them. When the train comes out front ,  cowboys will get off the train and the train will throw bombs off the chimney , continue shooting to the train until the foe bar gets 0.
-
 
