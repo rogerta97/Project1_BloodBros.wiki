@@ -16,10 +16,11 @@ The player's character is located on first plane, with an always static point of
 
 **Character abilities:**
 
-* **Move through the screen**: the player can run and crouch, but only in left and right directions. He cannot go forward nor backwards. He cannot walk outside the screen. 
-* **Shoot**: the player can defeat the enemies by shooting at them. The game uses the same input to move the player and to move the aiming reticle, switching between them if the shoot button is pressed. The character will keep firing automatically for as long the shoot button is pressed. The rate of fire and damage of the shot depends on if there's any weapon power up activated.
-* **Roll**: the player can roll to left and right in order to evade enemy attacks. The player is invulnerable while is rolling, but if he ends over a bullet or a explosion he can die.
-* **Throw dynamite**: is the secondary weapon of the player, allowing him to inflict high damage on a big area of the scenario. While the ammo of the main weapon is unlimited, the dynamite runs out when using it. It is repleted by catching dynamite power-ups during the game.
+* **Move through the screen:** the player can run and crouch, but only in left and right directions. He cannot go forward nor backwards. He cannot walk outside the screen. 
+* **Aim:** the player must hover the aiming reticle over an enemy in order to damage it. The game uses the same input to move the player and to move the aiming reticle. If the shoot button is pressed, only the aiming reticle will move. If not, both the character and the reticle will move.
+* **Shoot:** the player can defeat the enemies by shooting at them.  The character will keep firing automatically for as long the shoot button is pressed. The rate of fire and damage of the shot depends on if there's any weapon power up activated.
+* **Roll:** the player can roll to left and right in order to evade enemy attacks. The player is invulnerable while is rolling, but if he ends over a bullet or a explosion he can die.
+* **Throw dynamite:** is the secondary weapon of the player, allowing him to inflict high damage on a big area of the scenario. While the ammo of the main weapon is unlimited, the dynamite runs out when using it. It is repleted by catching dynamite power-ups during the game.
 
 **In-stage elements:**
 
@@ -65,10 +66,10 @@ Both players have the same control characteristics, so it will we provided only 
 >The control format provided will be:
 > **Function** (arcade control / computer control config. 1 / computer control config. 2): brief explanation.
 
-* **Movement** (Joystick / w-a-s-d / arrow keys): the player can move from side to side, crouch by typing "down" and jump by typing "up". 
+* **Movement** (Joystick / w-a-s-d / arrow keys): the player can move from side to side and crouch by typing "down". The aiming reticle will move as well with the character. The "up" directions does only move the reticle, as the character can't jump.
 * **Shoot** (Button1 / Space / Ctrl key): the player shots once if tapped or fires continously if held.
-* **Aim** (Joystick + Button1 / w-a-s-d + Space / arrow keys + Ctrl key): if the shoot button is being pressed, the movement keys will now control the aiming reticle.
-* **Roll** (Button2 / Shift key / Alt key): the player displaces himself a determined distance, being immune to damage until finished. It can't be used in the air.
+* **Aim** (Joystick + Button1 / w-a-s-d + Space / arrow keys + Ctrl key): if the shoot button is being pressed, the movement keys will now only control the aiming reticle.
+* **Roll** (Button2 / Shift key / Alt key): the player displaces himself a determined distance, being immune to damage until finished. If the "down" key is pressed the character will perform a lower roll.
 * **Dynamite throw** (button3 / Alt key / Space): throws a dynamite to wherever the reticle is aiming to. Can be tapped quickly to throw several charges. If pressed does not change the movement control into aiming controls.
 
 
