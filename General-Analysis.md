@@ -4,16 +4,17 @@
 
 _Blood Bros._ is a shoot'em'up arcade machine game, published in Japan by TAD Corp in 1990, being later released in the USA by Fabtek. The main characters are a cowboy and an american indian, which are two brothers with the goal to capture the most dangerous bandit of the West, Big Bad John. The player can move horizontally, dodge amd shoot in front of a static scenario, where the enemies will appear and try to kill the player. Once all enemies are defeated, the player jumps to next scene. After three scenes the player must fight a extremely dangerous boss, which when defeated lets the player jump to the next stage, increasing overall difficulty. After > XX < stages, the player must fight the final boss in order to win the game.
 
-## Context:
-
-Blood Bros appeared on the later period of arcade machines, the team that originally developed the game was structured like following: 
+Development team:
 
 * Program : Dai. Kohama
 * Direction : Hiro. Kakiuchi
 * Graphic : Jun. Matsubara, Tetsu. Shiraishi, Jun. Fujisaku, Nao. Shishino
-* Sound : Yus. Aoki, Yuj.
+* Sound : Yus. Aoki, Yuj.Tezuka
 
-Tezuka when the market was benefiting from a slight increse of the popularity of arcades due to the arising beat'em'up and shoot'em'up genres. The game mechanics didn't were a great innovation, as they were mostly a copy of a previously released game, _Cabal_. Although the game wasn't a failure, it didn't reach the huge sells of competitors like _Pac-Man_, _Donkey Kong_ or _Defender_. It had a succesor developed under the same mechanics, but as most of the arcade machine market, was quickly surpassed by the home consoles success derived by the freshly released SNES and SEGA Mega Drive.
+
+## Context:
+
+Blood Bros appeared on the later period of arcade machines, when the market was benefiting from a slight increse of the popularity of arcades due to the arising beat'em'up and shoot'em'up genres. The game mechanics didn't were a great innovation, as they were mostly a copy of a previously released game, _Cabal_. Although the game wasn't a failure, it didn't reach the huge sells of competitors like _Pac-Man_, _Donkey Kong_ or _Defender_. It had a succesor developed under the same mechanics, but as most of the arcade machine market, was quickly surpassed by the home consoles success derived by the freshly released SNES and SEGA Mega Drive.
 
 
 
@@ -50,4 +51,4 @@ The two-player mode fitted perfectly the game mechanics of _Blood Bros._, raisin
 
 ## Techincal  profile
 
-The game was only supported by arcade machines, thus it needed quite few hardware power to run. The main CPU of the arcade machines of _Blood Bros._ was the Motorola 68000, which worked on 10 MHz, supported by a Zilog Z80 to control the sound system. It contained sound integrated systems like YM3812 or OKI6295, the first ran at 3.57 Mhz while the second ran at 8Khz. This hardware is clearly overpassed by current technology, but it was enough to run a low-requirements game like _Blood Bros._All this engine let the game run with a complete resolution of 256 x 224 pixels with a total number of 2048 colours.
+The game was only supported by arcade machines, thus it needed quite few hardware power to run. The main CPU of the arcade machines of _Blood Bros._ was the Motorola 68000, which worked on 10 MHz, supported by a Zilog Z80 to control the sound system. It contained sound integrated systems like YM3812 or OKI6295, the first ran at 3.57 Mhz while the second ran at 8Khz. The game was shown in 256 x 224 resolution screen with 2048 colors. This hardware is clearly overpassed by current technology, but it was enough to run a low-requirements game like _Blood Bros._
