@@ -16,7 +16,7 @@ The player's character is located on first plane, with an always static point of
 
 **Character abilities:**
 
-* **Move through the screen**: the player can run, jump and crouch, but only in left and right directions. He cannot go forward nor backwards. He cannot walk outside the screen.
+* **Move through the screen**: the player can run and crouch, but only in left and right directions. He cannot go forward nor backwards. He cannot walk outside the screen. 
 * **Shoot**: the player can defeat the enemies by shooting at them. The game uses the same input to move the player and to move the aiming reticle, switching between them if the shoot button is pressed. The character will keep firing automatically for as long the shoot button is pressed. The rate of fire and damage of the shot depends on if there's any weapon power up activated.
 * **Roll**: the player can roll to left and right in order to evade enemy attacks. The player is invulnerable while is rolling, but if he ends over a bullet or a explosion he can die.
 * **Throw dynamite**: is the secondary weapon of the player, allowing him to inflict high damage on a big area of the scenario. While the ammo of the main weapon is unlimited, the dynamite runs out when using it. It is repleted by catching dynamite power-ups during the game.
