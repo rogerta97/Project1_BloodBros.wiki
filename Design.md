@@ -1,5 +1,55 @@
 # **Gameplay**
 
+### Starting the game:
+
+Once a credit has been introduced, the player can access the main menu. From there he can travel to several screens, furtherly explained on the **UI section**. If there's enough credits, the second player can join now the game and co-op gameplay is loaded. The main player will always have assigned the cowboy character, and the second the indian. Although the indian carries a rifle as main weapon and the cowboy two revolvers, the main shot of both of them is equal in all the aspects. The gameplay is as well equal for both players, so for further on we will assume that there's only one player.
+
+### Game progression:
+
+The game is divided in five levels of increased difficulty, containing each one four stages. The last stage of every level features a Boss battle where the skill of the player will be highly challenged. In the last stage of the fifth level the player must face Big Bad John, the final boss of the game, who when defeated allows the player to finish the game. 
+
+### Stage gameplay:
+
+The player must beat stages in order to advance in the game, thus being it the main and only activity of the game. The goal of the stage is to survive until the FOE meter (lately explained) is depleted. Enemies will appear through the whole stage shooting at the player and trying to kill him. If the player runs out of lifes before completing it, the game is over. 
+
+The player's character is located on first plane, with an always static point of view looking at him from behind. In front of him there's the stage scenario, featuring several layers of depth that simulates distance to the player. The scenarios are usually western scenes like the american desert or gold-digger towns. 
+
+**Character abilities:**
+
+* Moving through the screen: the player can run, jump and crouch, but only in left and right directions. He cannot go forward nor backwards. He cannot walk outside the screen.
+* Shooting: the player can defeat the enemies by shooting at them. The game uses the same input to move the player and to move the aiming reticle, switching between them if the shoot button is pressed. The character will keep firing automatically for as long the shoot button is pressed. The rate of fire and damage of the shot depends on if there's any weapon power up activated.
+* Dodging: the player can roll to left and right in order to evade enemy attacks. The player is invulnerable while is rolling, but if he ends over a bullet or a explosion he can die.
+* Throwing dynamite: is the secondary weapon of the player, allowing him to inflict high damage on a big area of the scenario. While the ammo of the main weapon is unlimited, the dynamite runs out when using it. It is repleted by catching dynamite power ups during the game.
+
+**In-stage elements:**
+
+* **Enemies**: The game features several kinds of enemies with different kinds of attacks, endurance and speed. They will always attack the player by a "bullet" which will behave one way or another depending of the enemy (i.e. bombs are huge and move in arc, bullets are smaller and go in a straight line). The enemy bullets can take several shapes, like fireballs or missiles.  <<< (_s'ha de ampliar considerablement_)
+
+* **Destroyable scenario elements**: Several of the buildings and structures of the game can be collapsed by inflicting damage to them, granting points, showing Points NPCs and eliminating enemy coberture.
+
+* **NPCs**: There are two main kinds of NPCs in the game: the power-up NPCs and Special NPCs. The power-up ones are always the same (the three hogs and the little indian) and grant always the same power-up. They appear always from the sides of the screen (but at different profundity layers) and already in movement. The Special NPCs are usually innocent citizens that will appear when some scenario element is destroyed and will try to flee immediately, although it includes some other elements like the horses of defeated enemies. They can grant points, dynamite or the shotgun power-up when shot. 
+
+* **Power Ups:**
+
+_Points-_> When you destroy a building or defeat heavy enemies like the zeppelin or planes some points will fall out. It can contain 1000, 2000, 5000, 7000, 10000 or 20000 points depending on the level and the destroyed element. The Tin-can can drop points too, increasing the value in every consecutive shot.
+
+_Dynamite_-> Replensihes one use of the dynamite weapon. It can be obtained by defeating heavy enemies (or by exploding an enemy bomb in the air) granting one dynamite power-up, or by shooting Special NPCs and the orange hog, granting one power-up per shot.
+
+_Shotgun_-> Changes the main weapon of the player by the shotgun (although the character is shown always with the same gun). The shotgun power-up changes the aiming reticle, and increases damage value altough decreasing rate of fire. It can be dropped by the gray pig, Special NPCs and in some cases the Tin-can. It has unlimited ammo but only lasts a limited amount of time. If another shotugun power-up is collected while the current isn't depleted, the lasting time increases.
+
+_Machinegun_-> Uses the same rules than the shotgun, but in this case the damage is reduced but the firing rate is greatly increased. It can be obtained from the pink pig, from the little Indian who appears in the final stage of every level and  it will appear automatically when you run out of lifes.
+
+_1-up_-> The least frequent power-up on the game. Can only be obtained by shooting the Tin-can eight consecutive time on the first try in level 1-1 and 4-1. It also pops up when you run out of lives, although in co-op  mode the second player can pick it up.
+
+* **User Interface:**
+
+
+
+
+
+
+
+
 In blood Bros, a Cowboy an Indian team-up to hunt the most wanted criminal in Dodge City “Big Bad John”.
 The player character are seen from behind. Some screens feature protective walls (which can be destroyed or get damaged by enemy or own fire).
 
@@ -59,14 +109,3 @@ _**_**BOSS**_: The Train**_
 Easy boss, shoot the train while it moves down the screen. When the train get closer shoot to the cannons to destroy them. When the train comes out front ,  cowboys will get off the train and the train will throw bombs off the chimney , continue shooting to the train until the foe bar gets 0.
 
 
-# **Bonusses**
-
-_Points-_> When you destroy building, big enemies like the zeppelin, planes and the tin-can. You can get 1000, 2000, 5000, 7000, 10000 and 20000 point.
-
-_Dynamite_-> Heavy damage in area. Shooting the orange pig, the special character like ladies, the tin can, enemies like machinegun and if you shoot a bomb in the air that will be destroyed and drop a dynamite bar.
-
-_Shotgun_-> Heavy damage the most powerful weapon but the slower one. Dropped by the gray pig, special characters and in some cases the tin can. If you collect more of one at the same time the duration is incremented.
-
-_Machinegun_-> Bit weaker than the shotgun but is the fastest shooting weapon. Obtained of the pink pig, the little Indian who appears in the final level of every stage and when you die, if you collect more than one the time is increased.
-
-_1-up_-> Shooting the Tin can 8 consecutive time on the first try in level 1-1 and 4-1. Few times when you die the game drops a 1-up with the machinegun to catch you and use a credit. In 2-player-mode the other player can steal this bonuses.
