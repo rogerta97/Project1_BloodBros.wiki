@@ -80,7 +80,7 @@ Both players have the same control characteristics, so it will we provided only 
 
 In the first stage, the player will start with two lives, zero points, the basic weapon and ten dynamite charges. Everytime a stage is beaten, the number of lifes, the points and the dynamite charges will be kept, but if the player has equipped some power-up weapoon, it will be lost.
 
-The stage will be beaten once the FOE bar is depleted by defeating all the enemies or the boss. Once finished, all destroyable elements in the scenario will collapse and the character will do the "victory dance".
+The stage will be beaten once the FOE bar is depleted by defeating all the enemies or the boss. Once finished, all destroyable elements in the scenario will collapse and the character will do the "victory dance". Everytime a level is started a screen will be shown displaying four pictures of the stages of the level.
 
 > The stage format provided will be:
 >
