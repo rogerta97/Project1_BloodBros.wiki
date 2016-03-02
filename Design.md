@@ -103,12 +103,12 @@ _(**) Special character drop bonusses._
 * At the beginning of the stage you can get a 1-up and 10.000 pointsif you are able to shoot eight times the Tin-can before it hits the ground, only at the first try. Shooting the left building will make appear a man-on-toilet (_SPNC_), while in the right one a couple kissing (_SPNC_). Enemies will appear from the sides and from the building's windows, so take them down quickly.
 
 
+
 **Stage 1-2** (Meadow) 
-* Enemies* 1, 4b(show the gun), 5,6, 7, 8(do nothing), 9, 10.
 * Very easy level. Shotgun. Two houses and a windmill.
-* Enemies:
+* Enemies (1, 4b(show the gun), 5,6, 7, 8(do nothing), 9, 10):
       - Orange shirt cowbow (1).
-      - Gunnery diligence (4b): same as the unnarmed diligance, but now it has shooting cannon.
+      - Gunnery diligence (4b): same as the unnarmed diligence, but now it has shooting cannon.
       - Orange shirt indian (5): same as (1), but with slightly higher health.
       - Orange shirt mounted indian (6): same as (2), but with slightly higher health.
       - Blue shirted indian (7): same as (3), but with slightly higher health.
