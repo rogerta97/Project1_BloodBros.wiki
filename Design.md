@@ -2,15 +2,15 @@
 
 ### Starting the game:
 
-Once a credit has been introduced, the player can access the main menu. From there he can travel to several screens, furtherly explained on the [UI section](https://github.com/rodrigodpl/Project1_BloodBros/wiki/UI). If there's enough credits, the second player can join now the game and co-op gameplay is loaded. The main player will always have assigned the cowboy character, and the second the indian. Although the indian carries a rifle as main weapon and the cowboy two revolvers, the main shot of both of them is equal in all the aspects. The gameplay is as well equal for both players, so for further on we will assume that there's only one player.
+Once a credit has been introduced, the player can access the main menu. From there he can travel to several screens, furtherly explained on the [UI section](https://github.com/rodrigodpl/Project1_BloodBros/wiki/UI). If there's enough credits, the second player can join now the game and co-op gameplay is loaded. The main player will always have assigned the cowboy character, and the second the indian. Although the indian carries a rifle as main weapon and the cowboy two revolvers, the basic shot of both of them is equal in all the aspects. The gameplay is as well equal for both players, so for further on we will assume that there's only one player.
 
 ### Game progression:
 
-The game is divided in five levels of increased difficulty, containing each one four stages. The last stage of every level features a Boss battle where the skill of the player will be highly challenged. The player must defeat enough enemies or the stage boss in order to complete it and progress in the game. The player loses a life if an enemy bullet or explosion contacts it's body, either by direct hit or by dodging and ending over one. If the player loses all his lifes he must consume a credit to keep player or after a certain time the game will enter into stand-by mode. The game is beaten when the player defeats the Final Boss on stage 5-4.
+The game is divided in five levels of increased difficulty, containing each one four stages. The last stage of every level features a Boss battle where the skill of the player will be highly challenged. The player must defeat enough enemies or the stage boss in order to complete it and progress in the game. The player loses a life if an enemy bullet or explosion contacts it's body, either by direct hit or by dodging and ending over one. If the player loses all his lives he must consume a credit to keep player or, after a certain time, the game will enter into stand-by mode. The game is beaten when the player defeats the Final Boss on stage 5-4.
 
 ### Stage gameplay:
 
-The player must beat stages in order to advance in the game, thus being it the main and only activity of the game. The goal of the stage is to survive until the FOE meter (lately explained) is depleted. Enemies will appear through the whole stage shooting at the player and trying to kill him. If the player runs out of lifes before completing it, the game is over. 
+The player must beat stages in order to advance in the game, thus being it the main and only activity of the game. The goal of the stage is to survive until the FOE meter (lately explained) is depleted. Enemies will appear through the whole stage shooting at the player and trying to kill him. If the player runs out of lives before completing it, the game is over. 
 
 The player's character is located on first plane, with an always static point of view looking at him from behind. In front of him there's the stage scenario, featuring several layers of depth that simulates distance to the player. The scenarios are usually western scenes like the american desert or gold-digger towns. 
 
@@ -18,12 +18,12 @@ The player's character is located on first plane, with an always static point of
 
 * **Move through the screen**: the player can run, jump and crouch, but only in left and right directions. He cannot go forward nor backwards. He cannot walk outside the screen.
 * **Shoot**: the player can defeat the enemies by shooting at them. The game uses the same input to move the player and to move the aiming reticle, switching between them if the shoot button is pressed. The character will keep firing automatically for as long the shoot button is pressed. The rate of fire and damage of the shot depends on if there's any weapon power up activated.
-* **Dodge**: the player can roll to left and right in order to evade enemy attacks. The player is invulnerable while is rolling, but if he ends over a bullet or a explosion he can die.
-* **Throw dynamite**: is the secondary weapon of the player, allowing him to inflict high damage on a big area of the scenario. While the ammo of the main weapon is unlimited, the dynamite runs out when using it. It is repleted by catching dynamite power ups during the game.
+* **Roll**: the player can roll to left and right in order to evade enemy attacks. The player is invulnerable while is rolling, but if he ends over a bullet or a explosion he can die.
+* **Throw dynamite**: is the secondary weapon of the player, allowing him to inflict high damage on a big area of the scenario. While the ammo of the main weapon is unlimited, the dynamite runs out when using it. It is repleted by catching dynamite power-ups during the game.
 
 **In-stage elements:**
 
-* **Enemies**: The game features several kinds of enemies with different kinds of attacks, endurance and speed. They will always attack the player by a "bullet" which will behave one way or another depending of the enemy (i.e. bombs are huge and move in arc, bullets are smaller and go in a straight line). The enemy bullets can take several shapes, like fireballs or missiles.  <<< (_s'ha de ampliar considerablement_)
+* **Enemies**: The game features several kinds of enemies with different kinds of attacks, endurance and speed. They will always attack the player shooting a "bullet" which will behave one way or another depending of the enemy (i.e. bombs are huge and move in arc, bullets are smaller and go in a straight line...). Enemy bullets can take several shapes, like fireballs or missiles.  <<< (_s'ha de ampliar considerablement_)
 
 * **Destroyable scenario elements**: Several of the buildings and structures of the game can be collapsed by inflicting damage to them, granting points, showing Points NPCs and eliminating enemy cover.
 
@@ -35,25 +35,25 @@ The player's character is located on first plane, with an always static point of
 
 * **Power Ups:**
 
- - **Points:** When you destroy a building or defeat heavy enemies like the zeppelin or planes some points will fall out. It can contain 1000, 2000, 5000, 7000, 10000 or 20000 points depending on the level and the destroyed element. The Tin-can can drop points too, increasing the value in every consecutive shot.
+ - **Points:** When you destroy a building or defeat heavy enemies like the zeppelin or planes some points can fall out. It can contain 1000, 2000, 5000, 7000, 10000 or 20000 points depending on the level and the destroyed element. The Tin-can can drop points too, increasing the value in every consecutive shot.
 
  - **Dynamite:** Replensihes one use of the dynamite weapon. It can be obtained by defeating heavy enemies (or by exploding an enemy bomb in the air) granting one dynamite power-up, or by shooting Special NPCs and the orange hog, granting one power-up per shot.
 
- - **Shotgun:** Changes the main weapon of the player by the shotgun (although the character is shown always with the same gun). The shotgun power-up changes the aiming reticle, and increases damage value altough decreasing rate of fire. It can be dropped by the gray pig, Special NPCs and in some cases the Tin-can. It has unlimited ammo but only lasts a limited amount of time. If another shotugun power-up is collected while the current isn't depleted, the lasting time increases.
+ - **Shotgun:** Changes the main weapon of the player by the shotgun (although the character is shown always with the same gun). The shotgun power-up changes the aiming reticle, and increases damage value although decreasing rate of fire. It can be dropped by the gray hog, Special NPCs and in some cases the Tin-can. It has unlimited ammo but only lasts a limited amount of time. If another shotugun power-up is collected while the current isn't depleted, the lasting time increases.
 
- - **Machinegun:** Uses the same rules than the shotgun, but in this case the damage is reduced but the firing rate is greatly increased. It can be obtained from the pink pig, from the little Indian who appears in the final stage of every level and  it will appear automatically when you run out of lifes.
+ - **Machinegun:** Uses the same rules than the shotgun, but in this case the damage is reduced while the firing rate is greatly increased. It can be obtained from the pink hog, from the little Indian who appears in the final stage of every level and it will appear automatically when you run out of lifes.
 
- - **1-up:** The least frequent power-up on the game. Can only be obtained by shooting the Tin-can eight consecutive time on the first try in level 1-1 and 4-1. It also pops up when you run out of lives, although in co-op  mode the second player can pick it up.
+ - **1-up:** The least frequent power-up on the game. Can only be obtained by shooting the Tin-can eight consecutive times on the first try in level 1-1 and 4-1. It also pops up when you run out of lives, although in co-op mode the other player can pick it up.
 
 * **User Interface:**
 
  - **Dynamite meter:** shows hoy many dynamite throws can you perform, unabling the feature if the counter reaches zero. Up to ninety-nine charges, if the meter is already on ninety-nine and the player picks up a dynamite power-up it will disappear but the meter won't increase.
 
- - **FOE meter:** A stage progression bar that shows the player of many enemies must be defeated in order to complete the stage. It displays how many enemies must the player defeat, not hoy many enemies are left in the stage, so the last enemy you kill hasn't got to be the last enemy on the screen. If the player keep dodging bullets but doesn't kill enemies, the FOE bar keeps equal. In not-boss stages, if the player loses a life, the FOE bar keeps equal. However, once the level boss has appeared, the FOE meter will display it's health and will be fully repleted if the player dies. This does not happen in co-op mode unless both players die at the same time.
+ - **FOE meter:** A stage progression bar that shows the player of many enemies must be defeated in order to complete the stage. It displays how many enemies must the player defeat, not how many enemies are left in the stage, so the last enemy you kill hasn't got to be the last enemy on the screen. If the player keep dodging bullets but doesn't kill enemies, the FOE bar keeps equal. In not-boss stages, if the player loses a life, the FOE bar keeps equal. However, once the level boss has appeared, the FOE meter will display it's health and will be fully repleted if the player dies. This does not happen in co-op mode unless both players die at the same time.
 
  - **Score meter**: a display showing the current points of each of the current players and the top score on the high-scores page.
 
- - **Credit meter**: a display showing how many credits does the player currently have. 
+ - **Credit meter**: a display showing how many credits does the player currently have left. 
 
 
 ### Controls:
@@ -63,9 +63,9 @@ The game was developed for arcade machines so it features arcade-adapted control
 Both players have the same control characteristics, so it will we provided only one player controls.
 
 >The control format provided will be:
-> **Function** (arcade control / computer control config. 1 / computer control config. 2): brief explanation
+> **Function** (arcade control / computer control config. 1 / computer control config. 2): brief explanation.
 
-* **Movement** (Joystick / w-a-s-d / arrow keys): the player can move from side to side, crouch by typing "down" and jump by typing up. 
+* **Movement** (Joystick / w-a-s-d / arrow keys): the player can move from side to side, crouch by typing "down" and jump by typing "up". 
 * **Shoot** (Button1 / Space / Ctrl key): the player shots once if tapped or fires continously if held.
 * **Aim** (Joystick + Button1 / w-a-s-d + Space / arrow keys + Ctrl key): if the shoot button is being pressed, the movement keys will now control the aiming reticle.
 * **Roll** (Button2 / Shift key / Alt key): the player displaces himself a determined distance, being immune to damage until finished. It can't be used in the air.
@@ -74,7 +74,7 @@ Both players have the same control characteristics, so it will we provided only 
 
 ### Stages:
 
-In the first stage, the player will start with two lifes, zero points, the basic weapon and ten dynamite charges. Everytime a stage is beaten, the number of lifes, the points and the dynamite charges will be kept, but if the player has equipped some power-up weapoon, it will be lost.
+In the first stage, the player will start with two lives, zero points, the basic weapon and ten dynamite charges. Everytime a stage is beaten, the number of lifes, the points and the dynamite charges will be kept, but if the player has equipped some power-up weapoon, it will be lost.
 
 The stage will be beaten once the FOE bar is depleted by defeating all the enemies or the boss. Once finished, all destroyable elements in the scenario will collapse and the character will do the "victory dance".
 
