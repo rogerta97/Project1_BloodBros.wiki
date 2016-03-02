@@ -25,7 +25,9 @@ The player's character is located on first plane, with an always static point of
 
 * **Enemies**: The game features several kinds of enemies with different kinds of attacks, endurance and speed. They will always attack the player by a "bullet" which will behave one way or another depending of the enemy (i.e. bombs are huge and move in arc, bullets are smaller and go in a straight line). The enemy bullets can take several shapes, like fireballs or missiles.  <<< (_s'ha de ampliar considerablement_)
 
-* **Destroyable scenario elements**: Several of the buildings and structures of the game can be collapsed by inflicting damage to them, granting points, showing Points NPCs and eliminating enemy coberture.
+* **Destroyable scenario elements**: Several of the buildings and structures of the game can be collapsed by inflicting damage to them, granting points, showing Points NPCs and eliminating enemy cover.
+
+* **Player cover**: some elements like rolling barrels will pop the enemy bullets that hits them, providing a useful cover for the player. They are usually moving, making it difficult to keep covered, and can block the aim range of the player.
 
 * **NPCs**: There are two main kinds of NPCs in the game: the power-up NPCs and Special NPCs. 
  - The power-up NPCs are always the same (the three hogs and the little indian) and grant always the same power-up. They appear always from the sides of the screen (but at different profundity layers) and already in movement. 
@@ -54,36 +56,27 @@ The player's character is located on first plane, with an always static point of
  - **Credit meter**: a display showing how many credits does the player currently have. 
 
 
+### **Controls:**
+
+The game was developed for arcade machines so it features arcade-adapted controls. Nowadays it can be played mostly only on computer emulator, so we will provide some comfortable-playing computer controls, but minding that each user can modify them as they like.
+
+Both players have the same control characteristics, so it will we provided only one player controls.
+
+>The control format provided will be:
+> **Function** (arcade control / computer control config. 1 / computer control config. 2): brief explanation
+
+* **Movement** (Joystick / w-a-s-d / arrow keys): the player can move from side to side, crouch by typing "down" and jump by typing up. 
+* **Shoot** (Button1 / Space / Ctrl key): the player shots once if tapped or fires continously if held.
+* **Aim** (Joystick + Button1 / w-a-s-d + Space / arrow keys + Ctrl key): if the shoot button is being pressed, the movement keys will now control the aiming reticle.
+* **Roll** (Button2 / Shift key / Alt key): the player displaces himself a determined distance, being immune to damage until finished. It can't be used in the air.
+* **Dynamite throw** (button3 / Alt key / Space): throws a dynamite to wherever the reticle is aiming to. Can be tapped quickly to throw several charges. If pressed does not change the movement control into aiming controls.
 
 
+### **Stages:**
 
+In the first stage, the player will start with two lifes, zero points, the basic weapon and ten dynamite charges. Everytime a stage is beaten, the number of lifes, the points and the dynamite charges will be kept, but if the player has equipped some power-up weapoon, it will be lost.
 
-In blood Bros, a Cowboy an Indian team-up to hunt the most wanted criminal in Dodge City “Big Bad John”.
-The player character are seen from behind. Some screens feature protective walls (which can be destroyed or get damaged by enemy or own fire).
-
-The player starts with 2 lives that appear in form of spheres under the dynamite bars, when the player loses the lives has 10 seconds to use a credit and continue the game, when the players die drops the Machinegun and maybe a 1-up live, when the player die the foe bar continue in the same level but Boss fights, however, start from the beginning.
-
-The player starts with the primary gun with limitless ammunition and 10 dynamites, with which defeat the enemy troops and structures which collapses and shows hidden people (if shoot them drops objects or points) enemies guards.
-To complete the level there is a bar on the bottom called “foe” that shows the number of enemies in columns or the boss lives at the final stages, when the bar is empty means a successful completion of the level, all the remaining buildings and enemies on screen collapses by a explosion and the player goes to the next step with “victory dance walk” in to the horizon from cabal.
-
-Power-ups appear from time to tie, dropped by objects destroyed onscreen, special character who may run across, pigs, tip can or the little Indian who appears at the beginning of the last level of every stage.
-
-_**Controls**_
-
-**P1**
-joystick/arrows - move the crosshair in all the screen to help us reach the enemies
-         \ move hero (left and right only) tapping down the character bends.
-
-Button 1 - shoot, every tap makes a shoot if you hold it then the characther keep shoting and doesn't move with the arrows only the crosshair.
-
-Button 2 - the character jumps to dodge the bullets you can chosee the direction with the arrows, if you press this button with the down arrow presses the character rolls.
-
-Button 3 - throw dynamite to the crosshair position.
-
-**P2**
-uses the same mechanics selecting other buttons to move and play.
-
-# **Stages**
+The stage will be beaten once the FOE bar is depleted by defeating all the enemies or the boss. Once finished, all destroyable elements in the scenario will collapse and the character will do the "victory dance".
 
 _(*)Enemies will showed in the next point(falten els sprites)_
 _(**) Special character drop bonusses._
