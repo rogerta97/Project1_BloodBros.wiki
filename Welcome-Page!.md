@@ -15,7 +15,7 @@ Blood Bros is an arcade game released in 1990 by TAD Corporation. The game takes
 * Go see [UI](UI).
 * Go see [Audio](Audio).
 
-## Counts:
+## Accounts:
 
 **Slack**:
 * Andrey Ivanov: Andrey(andrey80765202).
