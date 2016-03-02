@@ -34,6 +34,9 @@ The player's character is located on first plane, with an always static point of
  - The power-up NPCs are always the same (the three hogs and the little indian) and grant always the same power-up. They appear always from the sides of the screen (but at different profundity layers) and already in movement. 
  - The Special NPCs are usually innocent citizens that will appear when some scenario element is destroyed and will try to flee immediately, although it includes some other elements like the horses of defeated enemies. They can grant points, dynamite or the shotgun power-up when shot. 
 
+* **The Tin-can:**
+On every stage there will be a tin-can dropped on the floor. If shot, the tin-can will elevate in the air and move to the right or to the left. If the player is able to hit consecutive times the can before it falls to the ground, it will keep droping points. The first shot that puts the tin-can in movement grants no points, the three next succesful shots grant 1000 points each one, the next three a dynamite power-up and the next one (the eighth time the player presses the shot button) grants a special bonus, which can be a great points reward or weapons power-up. If the player is able to execute the eight-consecutive shot serie the first time he hits the can, the special bonus is even better, granting even an extra life in some stages. The special bonus, both the first-timer and the usual one change in every stage.
+
 * **Power Ups:**
 
  - **Points:** When you destroy a building or defeat heavy enemies like the zeppelin or planes some points can fall out. It can contain 1000, 2000, 5000, 7000, 10000 or 20000 points depending on the level and the destroyed element. The Tin-can can drop points too, increasing the value in every consecutive shot.
