@@ -13,6 +13,10 @@ The user interface is everything that the game uses in order to communicate with
 
 * **Credit meter**: a display showing how many credits does the player currently have left. 
 
+* **Shooting Area**: this is the area where the 
+
+![](http://postimg.org/image/o14e8lizb/)
+
 ### Controls
 
 The control format provided will be explained like following:
