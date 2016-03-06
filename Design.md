@@ -1,7 +1,7 @@
 # **Design**
 
 
-## Gameplay:
+## Gameplay
 
 ### Starting the game:
 
