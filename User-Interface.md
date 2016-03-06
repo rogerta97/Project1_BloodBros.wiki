@@ -1,5 +1,6 @@
+___
 The user interface is everything that the game uses in order to communicate with the player.
-
+___
 ### Screen Aparences
 
 * **Dynamite meter:** shows hoy many dynamite throws can you perform, unabling the feature if the counter reaches zero. Up to ninety-nine charges, if the meter is already on ninety-nine and the player picks up a dynamite power-up it will disappear but the meter won't increase.
