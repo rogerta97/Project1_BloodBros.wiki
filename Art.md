@@ -1,14 +1,14 @@
 # **Art**
 
-## **MOOD ANALISY**
+## **Mood Analisis**
 
 
 
 
-## **SPRITES (main character, enemies, snpc)**
+## **Sprites (main character, enemies, snpc)**
 
 
-## **LEVEL ART**
+## **Level Art**
 
 Stage 1-1
 
