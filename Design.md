@@ -5,7 +5,7 @@
 
 ### Starting the game:
 
-Once a credit has been introduced, the player can commence the game. If there are enough credits, the second player can join the game and co-op gameplay is loaded. The first player will always have assigned the cowboy character, and the second player, the indian. Although the indian carries a rifle as main weapon and the cowboy two revolvers, the basic shot of both of them is equal in all the aspects. The gameplay is also equal for both players, so for further on we will assume that there's only one player.
+Once a credit has been introduced, the player can commence the game. If there are enough credits, the second player can join the game and co-op gameplay is loaded. The first player will always have assigned the cowboy character, and the second player, the Indian. Although the Indian carries a rifle as main weapon and the cowboy two revolvers, the basic shot of both of them is equal in all the aspects. The gameplay is also equal for both players, so for further on we will assume that there's only one player.
 
 ### Game progression:
 
@@ -34,29 +34,30 @@ The player's character is located on first plane, with an always static point of
 * **Player cover**: some elements like rolling barrels will pop the enemy bullets that hits them, providing a useful cover for the player. They are usually moving, making it difficult to keep covered, and can block the aim range of the player.
 
 * **NPCs**: There are two main kinds of NPCs in the game: the power-up NPCs and Special NPCs. 
- - The power-up NPCs are always the same (the three hogs and the little indian) and grant always the same power-up. They appear always from the sides of the screen (but at different profundity layers) and already in movement. 
+ - The power-up NPCs are always the same (the three hogs and the little Indian) and grant always the same power-up. They appear always from the sides of the screen (but at different profundity layers) and already in movement. 
  - The Special NPCs are usually innocent citizens that will appear when some scenario element is destroyed and will try to flee immediately, although it includes some other elements like the horses of defeated enemies. They can grant points, dynamite or the shotgun power-up when shot. 
 
 * **The Tin-can:**
-On every stage there will be a tin-can dropped on the floor. If shot, the tin-can will elevate in the air and move to the right or to the left. If the player is able to hit consecutive times the can before it falls to the ground, it will keep droping points. The first shot that puts the tin-can in movement grants no points, the three next succesful shots grant 1000 points each one, the next three a dynamite power-up and the next one (the eighth time the player presses the shot button) grants a special bonus, which can be a great points reward or weapons power-up. If the player is able to execute the eight-consecutive shot serie the first time he hits the can, the special bonus is even better, granting even an extra life in some stages. The special bonus, both the first-timer and the usual one change in every stage.
+On every stage there will be a tin-can dropped on the floor. If shot, the tin-can will elevate in the air and move to the right or to the left. If the player is able to hit consecutive times the can before it falls to the ground, it will keep dropping points. The first shot that puts the tin-can in movement grants no points, the three next successful shots grant 1000 points each one, the next three a dynamite power-up and the next one (the eighth time the player presses the shot button) grants a special bonus, which can be a great points reward or weapons power-up. If the player is able to execute the eight-consecutive shot serie the first time he hits the can, the special bonus is even better, granting even an extra life in some stages. The special bonus, both the first-timer and the usual one change in every stage.
 
 * **Power Ups:**
 
  - **Points:** When you destroy a building or defeat heavy enemies like the zeppelin or planes some points can fall out. It can contain 1000, 2000, 5000, 7000, 10000 or 20000 points depending on the level and the destroyed element. The Tin-can can drop points too, increasing the value in every consecutive shot.
 
- - **Dynamite:** Replensihes one use of the dynamite weapon. It can be obtained by defeating heavy enemies (or by exploding an enemy bomb in the air) granting one dynamite power-up, or by shooting Special NPCs and the orange hog, granting one power-up per shot.
+ - **Dynamite:** Replenishes one use of the dynamite weapon. It can be obtained by defeating heavy enemies (or by exploding an enemy bomb in the air) granting one dynamite power-up, or by shooting Special NPCs and the orange hog, granting one power-up per shot.
 
- - **Shotgun:** Changes the main weapon of the player by the shotgun (although the character is shown always with the same gun). The shotgun power-up changes the aiming reticle, and increases damage value although decreasing rate of fire. It can be dropped by the gray hog, Special NPCs and in some cases the Tin-can. It has unlimited ammo but only lasts a limited amount of time. If another shotugun power-up is collected while the current isn't depleted, the lasting time increases.
+ - **Shotgun:** Changes the main weapon of the player by the shotgun (although the character is shown always with the same gun). The shotgun power-up changes the aiming reticle, and increases damage value although decreasing rate of fire. It can be dropped by the gray hog, Special NPCs and in some cases the Tin-can. It has unlimited ammo but only lasts a limited amount of time. If another shotgun power-up is collected while the current isn't depleted, the lasting time increases.
 
- - **Machinegun:** Uses the same rules than the shotgun, but in this case the damage is reduced while the firing rate is greatly increased. It can be obtained from the pink hog, from the little Indian who appears in the final stage of every level and it will appear automatically when you run out of lifes.
+ - **Machine-gun:** Uses the same rules than the shotgun, but in this case the damage is reduced while the firing rate is greatly increased. It can be obtained from the pink hog, from the little Indian who appears in the final stage of every level and it will appear automatically when you run out of lifes.
 
  - **1-up:** The least frequent power-up on the game. Can only be obtained by shooting the Tin-can eight consecutive times on the first try in level 1-1 and 4-1. It also pops up when you run out of lives, although in co-op mode the other player can pick it up.
 
 ### Stages:
 
-In the first stage, the player will start with two lives, zero points, the basic weapon and ten dynamite charges. Everytime a stage is beaten, the number of lifes, the points and the dynamite charges will be kept, but if the player has equipped some power-up weapoon, it will be lost.
+In the first stage, the player will start with two lives, zero points, the basic weapon and ten dynamite charges. Every time a stage is beaten, the number of lifes, the points and the dynamite charges will be kept, but if the player has equipped some power-up weapon, it will be lost.
 
 The stage will be beaten once the FOE bar is depleted by defeating all the enemies or the boss. Once finished, all destroyable elements in the scenario will collapse and the character will do the "victory dance". Everytime a level is started a screen will be shown displaying four pictures of the stages of the level.
+
 
 > The stage format provided will be:
 >
@@ -71,17 +72,17 @@ The stage will be beaten once the FOE bar is depleted by defeating all the enemi
 >(*)_SNPC: Special NPC (drops power-ups or points)._
 
 _(*)Enemies will showed in the next point(falten els sprites)_
-_(**) Special character drop bonusses._
+_(**) Special character drop bonuses._
 
-**Stage 1-1** (Old west city)    
-* Very easy level. Shotgun and dynamite. Two near buildings and three far away, and the rolling cover barrels.  
+
+**Stage 1-1** (Old West City)    
+* Very easy level. Shotgun and dynamite. Two near buildings and another two in the back. In addition, there are 2 barrels on the left of the screen and 1 on the right, right in front of the two buildings, respectively. Furthermore, there is a rolling barrel that spawns from the right of the screen going in direction to the left.   
 * Enemies (1, 2, 3, 4): 
     - Orange shirt cowboy (1): very low health, only shoots.  
-    - Orange shirt mounted cowboy (2): low health, only shoots, faster due to the horse. The horse can be shot for extra points.  
+    - Orange shirt cowboy mounted on a horse (2): low health, only shoots, faster because mounted. The horse can be shot for extra points.  
     - Blue shirt cowboy (3): low health, can shoot and throw bombs.
-    - Unnarmed diligence(4): medium healt, grants points when destroyed but does not attack the player.
-* At the beginning of the stage you can get a 1-up and 10.000 pointsif you are able to shoot eight times the Tin-can before it hits the ground, only at the first try. Shooting the left building will make appear a man-on-toilet (_SPNC_), while in the right one a couple kissing (_SPNC_). Enemies will appear from the sides and from the building's windows, so take them down quickly.
-
+    - Unarmed diligence(4): medium health, grants points when destroyed but does not attack the player.
+* There will be a woman with a dress that you could shoot in order to get more dynamites. She will re-spawn again later. At the beginning of the stage you can get a 1-up and 10.000 points if you are able to shoot eight times the Tin-can before it hits the ground, only at the first try. Shooting the left building will make appear a man-on-toilet (_SPNC_), while in the right one a couple kissing (_SPNC_). Enemies will appear from the sides and from the building's windows, so take them down quickly.
 
 
 **Stage 1-2** (Meadow)   
@@ -92,9 +93,10 @@ _(**) Special character drop bonusses._
       - Orange shirt mounted indian (6): same as (2), but with slightly higher health.
       - Blue shirted indian (7): same as (3), but with slightly higher health.
       - Bombardment plane (8): a plane coming from the sky that will drop bombs on the player. Medium health, great area of effect.
-      - Unnarmed zeppelin: (9): It will appear after collapsing the buildings. Medium health. Does not attack the player.
-* By destroying the left building it will appear a woman taking a bath (_SPNC_) and by destroying the right one a indian playing the guitar, shoot at them to obtain points and the shotgun. Mind that the area of damage of the plane is quite large. If you continously fire to the trees behind the buildings it will keep dropping 20000 points bonus.
+      - Unarmed zeppelin: (9): It will appear after collapsing the buildings. Medium health. Does not attack the player.
+* By destroying the left building it will appear a woman taking a bath (_SPNC_) and by destroying the right one a Indian playing the guitar, shoot at them to obtain points and the shotgun. Mind that the area of damage of the plane is quite large. If you continuously fire to the trees behind the buildings it will keep dropping 20000 points bonus.
 Destroying the 2 buildings appears special character on the left a woman taking a bath on the right an Indian playing the 
+
 
 **Stage 1-3** (River bridge)   
 * Easy level. Shotgun and dynamite. Both bridges and both mountains.  
@@ -111,3 +113,8 @@ Destroying the 2 buildings appears special character on the left a woman taking 
 
 **BOSS: Armored train**    
 Easy boss. The train will appear from the furthest layer of the scenario, and will advance to the player until it's in the first layer. Shoot at it while it's still far, and if you're going to use dynamite aim to the central wagon in order to damage all three. When it reaches the player location, keep shooting at the popping cowboys as they are the main thread, until the train depletes it's life.
+
+
+**Stage 2-1** (Cave)   
+*  Medium level. Shotgun and dynamite. * Enemies (1, 2, 4, 5, 8).
+* Just right at the beginning of the level a little Indian will appear running through the screen. Try to shoot him to get the machines guns. In this level some waves of enemies will appear very quickly and the whole screen will be a rain of bullets on certain moments, so have the roll button ready. When the FOE bar is depleted the Armored train boss will appear.
