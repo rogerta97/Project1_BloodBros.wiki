@@ -72,9 +72,11 @@ The stage will be beaten once the FOE bar is depleted by defeating all the enemi
 > 
 >
 >
->_(*)_SNPC: Special NPC (drops power-ups or points)._
->_(*)_Enemies will showed in the next point(falten els sprites)._
->_(**)_Special character drop bonuses._
+>(*)_SNPC: Special NPC (drops power-ups or points).
+
+>(*)_Enemies will showed in the next point(falten els sprites).
+
+>(**)_Special character drop bonuses.
 
 
 **Stage 1-1** (Old West City)    
