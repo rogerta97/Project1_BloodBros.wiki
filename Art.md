@@ -8,6 +8,8 @@
 ## **Sprites (main character, enemies, snpc)**
 
 ### Enemies
+
+Stage 1.
 ![](https://github.com/rodrigodpl/Project1_BloodBros/blob/385ec2ec02a2d87672aa03705356d771067f9191/cowboy%20orange.png)
 Orange shirt cowboy(1):   low health, normal shoot, stop and shoot can crouch. Appears in stage 1,2 and 4. Jumps out of the buildings and holes. Can be in the first, second or third range line.
 
@@ -40,8 +42,33 @@ Armed zeppelin (9b): medium health and attacks player.
 Indian chieftain (10): Medium health, appears running and shouting also shoots a big range gun and leaves.
 
 ![](https://github.com/rodrigodpl/Project1_BloodBros/blob/master/Sprites/tren%20grande.jpg)
-Boss stage 1-4: Armored train
+Armored Train
 Easy boss. The train will appear from the furthest layer of the scenario, and will advance to the player until it's in the first layer. Meanwhile, there will be three cowboys spawning from left or right direction (at a time) and dealing damage. Shoot at it while it's still far, and if you're going to use dynamite aim to the central wagon in order to damage all three. When it reaches the player location, keep shooting at the popping cowboys as they are the main thread, until the train depletes it's life.
+
+### Enemies
+
+Special NPC.
+
+stage 1-1
+
+![](https://github.com/rodrigodpl/Project1_BloodBros/blob/master/Sprites/lady.png)
+lady: If shoot them starts to run every time hitted becomes faster, she is taking skirt , time to see embarrassments.
+Will drop bombs until fall. Appears in stage 1-1 at the beginning.
+
+![](https://github.com/rodrigodpl/Project1_BloodBros/blob/master/Sprites/toilet.png)
+Man on toilet: Unconfortable moment? for sure, they will drop bombs and a shotgun if complet all the consecutive shoots.
+
+![](https://github.com/rodrigodpl/Project1_BloodBros/blob/master/Sprites/couple.png)
+The couple: So romantic, wait we've a battle get out of here! will drop bombs until the couple leaves. But wait a moment, He runs off and leaves her alone...
+
+stage 1-2
+
+![](https://github.com/rodrigodpl/Project1_BloodBros/blob/master/Sprites/bath%20girl.png)
+girl taking a bath: will drop few shotguns
+
+![](https://github.com/rodrigodpl/Project1_BloodBros/blob/master/Sprites/guitar.png)
+the guitarrist: will drop 1000p per shoot.
+
 
 
 ## **Level Art**
