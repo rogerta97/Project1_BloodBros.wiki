@@ -83,8 +83,8 @@ The stage will be beaten once the FOE bar is depleted by defeating all the enemi
 * Very easy level.
 * Description: Two near buildings and another two in the back. In addition, there are 2 barrels on the left of the screen and 1 on the right, right in front of the two buildings, respectively. Furthermore, there is a rolling barrel that spawns from the right of the screen going in direction to the left.   
 * Enemies (1, 2, 3, 4): 
-    - Orange shirt cowboy (1): very low health, only shoots.  
-    - Orange shirt cowboy mounted on a horse (2): low health, only shoots, faster because mounted. The horse can be shot for extra points.  
+    - Green shirt cowboy (1): very low health, only shoots.  
+    - Green shirt cowboy mounted on a horse (2): low health, only shoots, faster because mounted. The horse can be shot for extra points.  
     - Blue shirt cowboy (3): low health, can shoot and throw bombs.
     - Unarmed diligence (4): medium health, grants points when destroyed but does not attack the player.
 * There will be a woman with a dress that you could shoot in order to get more dynamites. She will re-spawn again later. At the beginning of the stage you can get a 1-up and 10.000 points if you are able to shoot eight times the Tin-can before it hits the ground, only at the first try. Furthermore, there will be a pig that will re-spawn some times that you can shoot to get dynamites. Shooting the left building will make appear a man-on-toilet (_SPNC_), while in the right one a couple kissing (_SPNC_). Enemies will appear from the sides and from the building's windows, so take them down quickly.
@@ -94,9 +94,9 @@ The stage will be beaten once the FOE bar is depleted by defeating all the enemi
 * Very easy level.
 * Description: Two houses and a windmill.
 * Enemies (1, 4b(show the gun), 5, 6, 7, 8, 9):
-      - Gunnery diligence (4b): same as the unarmed diligence, but now it has shooting cannon.
-      - Orange shirt Indian (5): same as (1), but with slightly higher health.
-      - Orange shirt Indian mounted on a horse (6): same as (2), but with slightly higher health.
+      - Gunnery diligence (4b): medium health, same as the unarmed diligence, but now it has shooting cannon.
+      - Green trouser Indian (5): same as (1), but with slightly higher health.
+      - Green trouser Indian mounted on a horse (6): same as (2), but with slightly higher health.
       - Blue shirted Indian (7): same as (3), but with slightly higher health.
       - Bombardment plane (8): a plane coming from the sky that will drop bombs on the player. Medium health, great area of effect.
       - Unarmed zeppelin: (9): It will appear after collapsing the buildings. Medium health. Does not attack the player.
@@ -107,13 +107,13 @@ The stage will be beaten once the FOE bar is depleted by defeating all the enemi
 * Easy level. 
 * Description: Two mountains being connected by two bridges and the player standing on the biggest third one. In the middle of the screen there is a waterfall creating a river between the mountains.
 * Enemies (4b, 5, 6, 7, 8, 9b, 10):
-      - Armed zeppelin (9b) : Medium health and attacks player.
+      - Armed zeppelin (9b): medium health and attacks player.
       - Indian chieftain (10): low health, shoots.
 * First off, the enemies will land on the bridge far away. There will be more enemies appearing from the waterfall, the bridges and the lateral caves. Try to collapse the mountains and the bridges as soon as possible as it won't let appear enemies there (the shotgun is the best option to do this). When destroying the left mountain, after blowing the top you must blow the sticking out structure before collapsing the mountain. Take care of the Indian chieftain that will appear on the right side when the shotgun hog appears.
 
 
 **Stage 1-4** (Train rails)   
-*  Medium level. 
+* Medium level. 
 * Description: A total of four layers with train tracks. In the back there is a huge mountain covering the all the back zone. Also there are "plants" between the second and third layer.
 * Enemies (1, 2, 3, 4, 5, 8, 9b).
  Note: Only the unarmed diligence grants points when destroyed.
@@ -125,7 +125,26 @@ Easy boss. The train will appear from the furthest layer of the scenario, and wi
 
 
 **Stage 2-1** (Cave)   
-*  Medium level.
-* Description: 
-* Enemies (1, 2, 4, 5, 8).
-* 
+* Medium level.
+* Description: The player is on a cave platform sort of thing separated from the enemies which are on the other side of the cave in a two layered "tunnels". Both layers (top and bottom one) can be destroyed granting some points. There are also some light bulbs on the second layer between the tunnels that can be shooted to gain points. In addition, there are green platforms (going up and down) that are stuck on green walls moving around from right to left direction. 
+* Enemies (1, 2, 3, 4b, 11):
+      - Big muscular bald guy with a rock-bomb (11): medium health, walks around the screen throwing a big rock-bomb. 
+* This level is pretty basic, probably as it is an introduction to the second stage. It´s all about shooting everything and having some attention on the enemies, due to they come from both sides of the two layers of tunnels. Also, as there is another enemies introduced, you have to be cautious not to get hit by the rock-bomb.
+
+
+**Stage 2-2** (Canyons) 
+* Medium level.
+* Description: A total of five canyons separated two by two on the left and right zone of the screen with one in the far distance isolated from them by a river and in the far horizon there is a huge mountain with a sea in front. All the canyons could be destroyed granting a lot of punctuation. 
+* Enemies (1, 2, 4c, 5, 6, 9b):
+      - Grenade-launcher diligence (4c): medium health, same as the gunnery diligence but now it launches grenades. 
+* At first, Indians will appear in groups from left and right jumping in front of player to commence the attack, so don´t get nervous and start shooting. This level is getting more complex for dodging all the enemies and this time, there is a new diligence which will spawn a couple of times during the level alongside two zeppelins that will start shooting at once in the middle of the level and again just a few seconds later. One will appear on the left and another on the right. Also there will be a lot of mounted cowboys and Indians too. There is a lot of action indeed!
+
+
+**Stage 2-2** (River) 
+* Medium level.
+* Description: There is a wide river isolating the player, which stands on a wooden raft and on the other side of the ground, there is a rocky made bridge with waterfalls from both left and right side. There is also a forest behind the rocky bridge and in the middle below the bridge but a little bit far away, there are some Indian tents. You could destroy the the rocky bridge for points.
+* Enemies (5, 6, 12, 13, 14):
+      - Underwater Indian shooter (12): comes out of the river for a second (if not shot) shooting a just once.
+      - Indians on a canoe (13): medium health, in pairs, they shoot once or twice only.
+      - Green trouser Indian mounted on a horse (14): this time they throw 6 arrows from the sky.
+* So, the level starts with two Indian groups of six running on top of the rocky bridge from the left and right side. They will eventually jump down (if you haven´t shot them all yet) and run to the direction where the opposite group have come from. This level gets a bit harder, because there will be 3 groups of underwater Indians on the left and right of the river, followed by another 3 groups of Indians on a canoe from both sides, all shooting respectively. For every canoe destroyed, there is a grenade power-up, so if there are 6 in total, that´s +6 grenades bonus. Also, note that after the groups on canoes, there will be some wreckage swimming around for bonus points. Also, exclusively during this level, there are some fish jumping around, 3 times exactly, waiting to be shot in order to provide you with a gun.
