@@ -29,3 +29,5 @@ The control format provided will be explained like following:
 * **Aim** (Joystick + Button1 / w-a-s-d + Space / arrow keys + Ctrl key): if the shoot button is being pressed, the movement keys will now only control the aiming reticle.
 * **Roll** (Button2 / Shift key / Alt key): the player displaces himself a determined distance, being immune to damage until finished. If the "down" key is pressed the character will perform a lower roll.
 * **Dynamite throw** (button3 / Alt key / Space): throws a dynamite to wherever the reticle is aiming to. Can be tapped quickly to throw several charges. If pressed does not change the movement control into aiming controls.
+
+Go [Home](Home)
