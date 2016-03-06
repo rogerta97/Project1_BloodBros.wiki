@@ -72,8 +72,10 @@ The stage will be beaten once the FOE bar is depleted by defeating all the enemi
 > 
 >
 >
->(*)SNPC: Special NPC (drops power-ups or points)._
->(*)Enemies will showed in the next point(falten els sprites)._
+>(*)SNPC: Special NPC (drops power-ups or points).
+>
+>(*)Enemies will showed in the next point(falten els sprites).
+>
 >(**)Special character drop bonuses.
 
 
