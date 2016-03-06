@@ -6,7 +6,11 @@
 
 
 ## **Sprites (main character, enemies, snpc)**
+1 ![](https://github.com/rodrigodpl/Project1_BloodBros/blob/385ec2ec02a2d87672aa03705356d771067f9191/cowboy%20orange.png)
+![](https://github.com/rodrigodpl/Project1_BloodBros/blob/master/Sprites/cowboyorangeriding.png) orange shirt cowboy->   low health, normal shoot, stop and shoot can crouch. Appears in stage 1,2 and 4. Jumps out of the buildings and holes. Can be in the first, second or third range line.
 
+2![](https://github.com/rodrigodpl/Project1_BloodBros/blob/master/Sprites/cowboy%20blue.png)
+blue shirt cowboy -> low health, can roll to dodge our bullets, first thrown grenades after normal shoot. Appears in stage 1. can be in the second and third range line. 
 
 ## **Level Art**
 
