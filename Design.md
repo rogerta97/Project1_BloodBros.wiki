@@ -140,7 +140,7 @@ Easy boss. The train will appear from the furthest layer of the scenario, and wi
 * At first, Indians will appear in groups from left and right jumping in front of player to commence the attack, so don´t get nervous and start shooting. This level is getting more complex for dodging all the enemies and this time, there is a new diligence which will spawn a couple of times during the level alongside two zeppelins that will start shooting at once in the middle of the level and again just a few seconds later. One will appear on the left and another on the right. Also there will be a lot of mounted cowboys and Indians too. There is a lot of action indeed!
 
 
-**Stage 2-2** (River) 
+**Stage 2-3** (River) 
 * Medium level.
 * Description: There is a wide river isolating the player, which stands on a wooden raft and on the other side of the ground, there is a rocky made bridge with waterfalls from both left and right side. There is also a forest behind the rocky bridge and in the middle below the bridge but a little bit far away, there are some Indian tents. You could destroy the the rocky bridge for points.
 * Enemies (5, 6, 12, 13, 14):
