@@ -1,3 +1,4 @@
+# **User Interface**
 ___
 The user interface is everything that the game uses in order to communicate with the player.
 ___
