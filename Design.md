@@ -96,8 +96,8 @@ The stage will be beaten once the FOE bar is depleted by defeating all the enemi
 * Enemies (1, 4b(show the gun), 5, 6, 7, 8, 9):
       - Gunnery diligence (4b): medium health, same as the unarmed diligence, but now it has shooting cannon.
       - Green trouser Indian (5): same as (1), but with slightly higher health.
-      - Green trouser Indian mounted on a horse (6): same as (2), but with slightly higher health.
-      - Blue shirted Indian (7): same as (3), but with slightly higher health.
+      - Green trouser Indian mounted on a horse (5b): same as (2), but with slightly higher health.
+      - Blue shirted Indian (6): same as (3), but with slightly higher health.
       - Bombardment plane (8): a plane coming from the sky that will drop bombs on the player. Medium health, great area of effect.
       - Unarmed zeppelin: (9): It will appear after collapsing the buildings. Medium health. Does not attack the player.
 * In the beginning of the level, there will be two pigs (one pink and another gray) running from right and left of the screen to the opposite directions. By destroying the left building (7000 points) it will appear a woman taking a bath (_SPNC_) and by destroying the right (10000 points) one a Indian playing the guitar, shoot at them to obtain points and the shotgun. Mind that the area of damage of the plane is quite large. If you continuously fire to the trees behind the buildings it will keep dropping 20000 points bonus.
