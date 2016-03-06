@@ -76,45 +76,52 @@ _(**) Special character drop bonuses._
 
 
 **Stage 1-1** (Old West City)    
-* Very easy level. Shotgun and dynamite. Two near buildings and another two in the back. In addition, there are 2 barrels on the left of the screen and 1 on the right, right in front of the two buildings, respectively. Furthermore, there is a rolling barrel that spawns from the right of the screen going in direction to the left.   
+* Very easy level.
+* Description: Two near buildings and another two in the back. In addition, there are 2 barrels on the left of the screen and 1 on the right, right in front of the two buildings, respectively. Furthermore, there is a rolling barrel that spawns from the right of the screen going in direction to the left.   
 * Enemies (1, 2, 3, 4): 
     - Orange shirt cowboy (1): very low health, only shoots.  
     - Orange shirt cowboy mounted on a horse (2): low health, only shoots, faster because mounted. The horse can be shot for extra points.  
     - Blue shirt cowboy (3): low health, can shoot and throw bombs.
-    - Unarmed diligence(4): medium health, grants points when destroyed but does not attack the player.
-* There will be a woman with a dress that you could shoot in order to get more dynamites. She will re-spawn again later. At the beginning of the stage you can get a 1-up and 10.000 points if you are able to shoot eight times the Tin-can before it hits the ground, only at the first try. Shooting the left building will make appear a man-on-toilet (_SPNC_), while in the right one a couple kissing (_SPNC_). Enemies will appear from the sides and from the building's windows, so take them down quickly.
+    - Unarmed diligence (4): medium health, grants points when destroyed but does not attack the player.
+* There will be a woman with a dress that you could shoot in order to get more dynamites. She will re-spawn again later. At the beginning of the stage you can get a 1-up and 10.000 points if you are able to shoot eight times the Tin-can before it hits the ground, only at the first try. Furthermore, there will be a pig that will re-spawn some times that you can shoot to get dynamites. Shooting the left building will make appear a man-on-toilet (_SPNC_), while in the right one a couple kissing (_SPNC_). Enemies will appear from the sides and from the building's windows, so take them down quickly.
 
 
 **Stage 1-2** (Meadow)   
-* Very easy level. Shotgun. Two houses and a windmill.
-* Enemies (1, 4b(show the gun), 5,6, 7, 8(do nothing), 9, 10):
-      - Gunnery diligence (4b): same as the unnarmed diligence, but now it has shooting cannon.
-      - Orange shirt indian (5): same as (1), but with slightly higher health.
-      - Orange shirt mounted indian (6): same as (2), but with slightly higher health.
-      - Blue shirted indian (7): same as (3), but with slightly higher health.
+* Very easy level.
+* Description: Two houses and a windmill.
+* Enemies (1, 4b(show the gun), 5, 6, 7, 8, 9):
+      - Gunnery diligence (4b): same as the unarmed diligence, but now it has shooting cannon.
+      - Orange shirt Indian (5): same as (1), but with slightly higher health.
+      - Orange shirt Indian mounted on a horse (6): same as (2), but with slightly higher health.
+      - Blue shirted Indian (7): same as (3), but with slightly higher health.
       - Bombardment plane (8): a plane coming from the sky that will drop bombs on the player. Medium health, great area of effect.
       - Unarmed zeppelin: (9): It will appear after collapsing the buildings. Medium health. Does not attack the player.
-* By destroying the left building it will appear a woman taking a bath (_SPNC_) and by destroying the right one a Indian playing the guitar, shoot at them to obtain points and the shotgun. Mind that the area of damage of the plane is quite large. If you continuously fire to the trees behind the buildings it will keep dropping 20000 points bonus.
-Destroying the 2 buildings appears special character on the left a woman taking a bath on the right an Indian playing the 
+* In the beginning of the level, there will be two pigs (one pink and another gray) running from right and left of the screen to the opposite directions. By destroying the left building (7000 points) it will appear a woman taking a bath (_SPNC_) and by destroying the right (10000 points) one a Indian playing the guitar, shoot at them to obtain points and the shotgun. Mind that the area of damage of the plane is quite large. If you continuously fire to the trees behind the buildings it will keep dropping 20000 points bonus.
 
 
 **Stage 1-3** (River bridge)   
-* Easy level. Shotgun and dynamite. Both bridges and both mountains.  
-* Enemies (4b, 5, 6, 7, 8, 10):
-      - Indian chieftain (10): (mounted??) low health, shoots.
-* The enemies will appear from the waterfall, the bridges and the lateral caves. Try to collapse the mountains and the bridges as soon as possible as it won't let appear enemies there (the shotgun is the best option to do this). When destroyind the left mountain, after blowing the top you must blow the sticking out structure before collapsing the mountain. Take care of the indian chieftain that will appear on the right side when the shotgun hog appears.
+* Easy level. 
+* Description: Two mountains being connected by two bridges and the player standing on the biggest third one. In the middle of the screen there is a waterfall creating a river between the mountains.
+* Enemies (4b, 5, 6, 7, 8, 9b, 10):
+      - Armed zeppelin (9b) : Medium health and attacks player.
+      - Indian chieftain (10): low health, shoots.
+* First off, the enemies will land on the bridge far away. There will be more enemies appearing from the waterfall, the bridges and the lateral caves. Try to collapse the mountains and the bridges as soon as possible as it won't let appear enemies there (the shotgun is the best option to do this). When destroying the left mountain, after blowing the top you must blow the sticking out structure before collapsing the mountain. Take care of the Indian chieftain that will appear on the right side when the shotgun hog appears.
 
 
 **Stage 1-4** (Train rails)   
-*  Medium level. Shotgun and dynamite. Nothing grants points when destroyed.
-* Enemies (1, 2, 4, 5, 8).
-* Just right at the beginning of the level a little indian will appear running through the screen. Try to shoot him to get the machines guns. In this level some waves of enemies will appear very quickly and the whole screen will be a rain of bullets on certain moments, so have the roll button ready. When the FOE bar is depleted the Armored train boss will appear.
+*  Medium level. 
+* Description: A total of four layers with train tracks. In the back there is a huge mountain covering the all the back zone. Also there are "plants" between the second and third layer.
+* Enemies (1, 2, 3, 4, 5, 8, 9b).
+ Note: Only the unarmed diligence grants points when destroyed.
+* Just right at the beginning of the level a little Indian will appear running through the screen. Try to shoot him to get the machines guns. In this level some waves of enemies will appear very quickly and the whole screen will be a rain of bullets on certain moments, so have the roll button ready. When the FOE bar is depleted the Armored train boss will appear.
 
 
 **BOSS: Armored train**    
-Easy boss. The train will appear from the furthest layer of the scenario, and will advance to the player until it's in the first layer. Shoot at it while it's still far, and if you're going to use dynamite aim to the central wagon in order to damage all three. When it reaches the player location, keep shooting at the popping cowboys as they are the main thread, until the train depletes it's life.
+Easy boss. The train will appear from the furthest layer of the scenario, and will advance to the player until it's in the first layer. Meanwhile, there will be three cowboys spawning from left or right direction (at a time) and dealing damage. Shoot at it while it's still far, and if you're going to use dynamite aim to the central wagon in order to damage all three. When it reaches the player location, keep shooting at the popping cowboys as they are the main thread, until the train depletes it's life.
 
 
 **Stage 2-1** (Cave)   
-*  Medium level. Shotgun and dynamite. * Enemies (1, 2, 4, 5, 8).
-* Just right at the beginning of the level a little Indian will appear running through the screen. Try to shoot him to get the machines guns. In this level some waves of enemies will appear very quickly and the whole screen will be a rain of bullets on certain moments, so have the roll button ready. When the FOE bar is depleted the Armored train boss will appear.
+*  Medium level.
+* Description: 
+* Enemies (1, 2, 4, 5, 8).
+* 
