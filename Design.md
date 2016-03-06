@@ -1,4 +1,6 @@
-# **Gameplay**
+# **Design**
+
+## Gameplay
 
 ### Starting the game:
 
