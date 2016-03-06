@@ -13,7 +13,8 @@ The user interface is everything that the game uses in order to communicate with
 
 * **Credit meter**: a display showing how many credits does the player currently have left. 
 
-* **Shooting Area**: this is the area where the 
+* **Shooting Area**: this is the area where the bullet of the player is going to impact, there are 3 different types of sight depending on the weapon you are carrying: 
+ 
 
 ![](http://postimg.org/image/o14e8lizb/)
 
