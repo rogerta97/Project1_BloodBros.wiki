@@ -5,11 +5,11 @@
 
 ### Starting the game:
 
-Once a credit has been introduced, the player can enter the game. If there's enough credits, the second player can join now the game and co-op gameplay is loaded. The main player will always have assigned the cowboy character, and the second the indian. Although the indian carries a rifle as main weapon and the cowboy two revolvers, the basic shot of both of them is equal in all the aspects. The gameplay is as well equal for both players, so for further on we will assume that there's only one player.
+Once a credit has been introduced, the player can commence the game. If there are enough credits, the second player can join the game and co-op gameplay is loaded. The first player will always have assigned the cowboy character, and the second player, the indian. Although the indian carries a rifle as main weapon and the cowboy two revolvers, the basic shot of both of them is equal in all the aspects. The gameplay is also equal for both players, so for further on we will assume that there's only one player.
 
 ### Game progression:
 
-The game is divided in five levels of increased difficulty, containing each one four stages. The last stage of every level features a Boss battle where the skill of the player will be highly challenged. The player must defeat enough enemies or the stage boss in order to complete it and progress in the game. The player loses a life if an enemy bullet or explosion contacts it's body, either by direct hit or by dodging and ending over one. If the player loses all his lives he must consume a credit to keep player or, after a certain time, the game will enter into stand-by mode. The game is beaten when the player defeats the Final Boss on stage 5-4.
+The game is divided in five levels of increasing difficulty, containing each one four stages. The last stage of every level features a Boss battle where the skill of the player will be highly challenged. The player must defeat enough enemies or the stage boss in order to complete it and progress in the game. The player loses a life if an enemy bullet or explosion contacts it's body, either by direct hit or by dodging and ending over one. If the player loses all his lives he must consume a credit to keep player or, after a certain time, the game will enter into stand-by mode. The game is beaten when the player defeats the Final Boss on stage 5-4.
 
 ### Stage gameplay:
 
@@ -19,7 +19,7 @@ The player's character is located on first plane, with an always static point of
 
 **Character abilities:**
 
-* **Move through the screen:** the player can run and crouch, but only in left and right directions. He cannot go forward nor backwards. He cannot walk outside the screen. 
+* **Move through the screen:** the player can run and crouch, but only in left and right directions. He cannot go forward nor backwards. He cannot walk outside the screen. Also he cannot jump.
 * **Aim:** the player must hover the aiming reticle over an enemy in order to damage it. The game uses the same input to move the player and to move the aiming reticle. If the shoot button is pressed, only the aiming reticle will move. If not, both the character and the reticle will move.
 * **Shoot:** the player can defeat the enemies by shooting at them.  The character will keep firing automatically for as long the shoot button is pressed. The rate of fire and damage of the shot depends on if there's any weapon power up activated.
 * **Roll:** the player can roll to left and right in order to evade enemy attacks. The player is invulnerable while is rolling, but if he ends over a bullet or a explosion he can die.
@@ -111,4 +111,3 @@ Destroying the 2 buildings appears special character on the left a woman taking 
 
 **BOSS: Armored train**    
 Easy boss. The train will appear from the furthest layer of the scenario, and will advance to the player until it's in the first layer. Shoot at it while it's still far, and if you're going to use dynamite aim to the central wagon in order to damage all three. When it reaches the player location, keep shooting at the popping cowboys as they are the main thread, until the train depletes it's life.
-
