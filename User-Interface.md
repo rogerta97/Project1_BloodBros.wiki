@@ -16,7 +16,7 @@ The user interface is everything that the game uses in order to communicate with
 * **Shooting Area**: this is the area where the bullet of the player is going to impact, there are 3 different types of sight depending on the weapon you are carrying: 
  
 
-![](http://postimg.org/image/o14e8lizb/)
+![](http://s30.postimg.org/nkgcez61d/image.jpg)
 
 ### Controls
 
