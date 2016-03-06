@@ -59,6 +59,7 @@ In the first stage, the player will start with two lives, zero points, the basic
 The stage will be beaten once the FOE bar is depleted by defeating all the enemies or the boss. Once finished, all destroyable elements in the scenario will collapse and the character will do the "victory dance". Everytime a level is started a screen will be shown displaying four pictures of the stages of the level.
 
 
+
 > The stage format provided will be:
 >
 >
@@ -72,9 +73,8 @@ The stage will be beaten once the FOE bar is depleted by defeating all the enemi
 >
 >
 >(*)_SNPC: Special NPC (drops power-ups or points)._
-
-_(*)Enemies will showed in the next point(falten els sprites)_
-_(**) Special character drop bonuses._
+>_(*)Enemies will showed in the next point(falten els sprites)_
+>_(**) Special character drop bonuses._
 
 
 **Stage 1-1** (Old West City)    
