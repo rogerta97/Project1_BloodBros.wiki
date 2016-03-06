@@ -62,8 +62,10 @@ The stage will be beaten once the FOE bar is depleted by defeating all the enemi
 > The stage format provided will be:
 >
 >
+>
 > **Stage X-X** (scenario):  
-> - Difficulty level. Obtainable power-ups (NPC shooting). Destroyable elements.  
+> - Difficulty level. 
+> - Description of level. 
 > - List and brief description of enemies (coded with a number for later reference).  
 > - Tips to beat the level (*).  
 > 
