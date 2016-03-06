@@ -10,6 +10,7 @@ Blood Bros is an arcade game released in 1990 by TAD Corporation. The game takes
        - Context.
        - Similar games. 
        - market positioning.
+       - Technical profile.
 * Go see [design](Design). 
 * Go see [art](Art). 
 * Go see [UI](UI).
