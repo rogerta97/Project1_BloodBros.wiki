@@ -1,4 +1,4 @@
-# *Blood Bros***.
+# Blood Bros.
 
 ###Stage 1-1
 ###Stage 1-2
